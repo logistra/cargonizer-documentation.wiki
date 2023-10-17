@@ -3,9 +3,9 @@
 |Endpoint|/consignment_costs|
 |[Formats](Sending-Requests#formats)|XML|
 |[Authentication](Authentication) required?|Yes|
-|[Sender ID](Authentication) required?|Yes|
+|[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
 
-## Formats [bajs]
+## Formats
 
 * XML
   * consignment_costs.xml or Accept: application/xml
