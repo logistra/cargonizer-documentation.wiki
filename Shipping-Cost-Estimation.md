@@ -1,7 +1,7 @@
 |||
 |---|---|
 |Endpoint|/consignment_costs|
-|[Formats](../Sending+Requests#Formats)|XML|
+|[Formats](../Sending+Requests#formats)|XML|
 |[Authentication](../Authentication) Required?|Yes|
 
 ## Formats
