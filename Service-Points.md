@@ -1,9 +1,9 @@
-## Formats
-
-* XML
-  * service_partners.xml or Accept: application/xml
-* JSON
-  * service_partners.json or Accept: application/json
+|||
+|---|---|
+|Endpoint|/service_partners|
+|[Formats](Sending-Requests#formats)|XML, JSON|
+|[Authentication](Authentication) required?|No, but *strongly recommended*|
+|[Sender ID](Authentication#supplying-a-sender-id) required?|No, but *strongly recommended*|
 
 ## Query string parameters
 
