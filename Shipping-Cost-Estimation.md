@@ -1,3 +1,9 @@
+|||
+|---|---|
+|Endpoint|/consignment_costs|
+|[Formats](../Formats)|XML|
+|[Authentication](../Authentication) Required?|Yes|
+
 ## Formats
 
 * XML
