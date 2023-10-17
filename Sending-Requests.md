@@ -83,3 +83,52 @@ Content-Type: application/xml
 |---|---|---|
 |JSON|.json|application/json|
 |XML|.xml|application/xml|
+
+
+## Query String Parameters
+
+The query string part of the URL can be used to supply parameters that alter the meaning of the request in some way.
+
+`GET /customers?country=SE&postcode=55600`
+
+Map and list parameters can be supplied using a custom syntax.
+
+### Maps
+
+Map values are encoded using `[` and `]`
+
+In the query string
+
+`GET /babyOfTheYear?baby[name]=Bart+Harley+Jarvis&baby[stats][weight]=90&baby[stats][height]=10&baby[disqualified]=true`
+
+The parameters correspond to this JSON document:
+
+```json
+{
+  "baby": {
+    "name": "Bart Harley Jarvis",
+    "stats": {
+      "weight": "90",
+      "height": "10"
+    },
+    "disqualified": "true"
+  }
+}
+```
+
+### Lists
+
+Any parameter, including those in maps, can be specified to be part of a list by adding `[]` at the end of the name.
+
+`GET /babyOfTheYear?baby[notes][]=Massive+underbite&baby[notes][]=Flat+back+of+head`
+
+```json
+{
+  "baby": {
+    "notes": [
+      "Massive underbite",
+      "Flat back of head"
+    ]
+  }
+}
+```
