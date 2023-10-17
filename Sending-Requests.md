@@ -1,21 +1,51 @@
+Cargonizer has an HTTP REST API.
+
+### Base URL
+
+`https://api.cargonizer.no`
+
+### Path / Endpoint
+
+The path section determines which endpoint and resource type you're working with. For example, the URL
+
+`https://api.cargonizer.no/customers`
+
+is used to work with the [Customers](../Customers) endpoint. Referring to a specific resource is done by adding that resource's ID to the URL:
+
+`https://api.cargonizer.no/customers/12345`
+
+## HTTP Methods
+
+The HTTP method determines the action you are performing on the endpoint/resource:
+
+|HTTP Method|Action|
+|---|---|
+|GET|Retrieve a resource|
+|POST|Create a resource|
+|PATCH| Update a resource|
+|DELETE|Delete a resource|
+
+
+## Formats
+
 You will encounter two main data formats using our API: XML and JSON. XML will eventually be phased out, and all new endpoints will use JSON.
 
-## Specifying format
+### Specifying format
 
-### Response
+#### Response
 
 The format of the response data is specified either by using an extension on the endpoint or by using the `Accept` header.
 
 ```
-GET /profile.xml
+GET /customers.xml
 ```
 
 ```
-GET /profile
+GET /customers
 Accept: application/xml
 ```
 
-### Request
+#### Request
 
 When sending data in a `POST` or `PATCH` request, the format of that data is specified using the `Content-Type` header.
 
@@ -28,7 +58,7 @@ Content-Type: application/xml
 </customer>
 ```
 
-### Request + Response
+#### Request + Response
 
 Combining the two, you specify the format of the data you're sending and the format of the data you will receive.
 
@@ -47,7 +77,7 @@ Content-Type: application/xml
 <xml/>
 ```
 
-## Extensions and Media Types
+### Extensions and Media Types
 
 |Format|Extension|Media Type|
 |---|---|---|
