@@ -5,7 +5,7 @@
 |[Authentication](Authentication) required?|Yes|
 |[Sender ID](Authentication) required?|Yes|
 
-## Formats {#bajs}
+## Formats [bajs]
 
 * XML
   * consignment_costs.xml or Accept: application/xml
