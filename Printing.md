@@ -6,7 +6,7 @@
 |[Formats](Sending-Requests#formats)|XML, JSON|
 |[Authentication](Authentication) required?|Yes|
 |[Sender ID](Authentication#supplying-a-sender-id) required?|No|
-|Requires [DirectPrint](https://logistra.no/01-produkter/directprint.html) physically connected to thermal printer(s)||
+|Requires [DirectPrint](https://logistra.no/01-produkter/directprint.html) physically connected to thermal printer(s)|No|
 
 ### Getting a list of all printers
 
@@ -39,7 +39,7 @@ response = http.execute();
 |[Formats](Sending-Requests#formats)|XML, JSON|
 |[Authentication](Authentication) required?|Yes|
 |[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
-|Requires [DirectPrint](https://logistra.no/01-produkter/directprint.html) physically connected to thermal printer(s)||
+|Requires [DirectPrint](https://logistra.no/01-produkter/directprint.html) physically connected to thermal printer(s)|Yes|
 
 Labels can be sent directly to a registered printer, or they can be downloaded as a PDF file. Both of these endpoints take a list of consignment- and item IDs, such that you may provide an entire consignment (one or more labels for one or more items) or a single consignment item (one label) to print.
 
