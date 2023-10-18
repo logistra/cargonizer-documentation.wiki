@@ -183,6 +183,7 @@ PrintsController enables sending pre-generated PDF/ZPL/EPL content to a printer.
 POST /prints
  
 **Parameters**
+
 Required/allowed parameters:
 
 ```
