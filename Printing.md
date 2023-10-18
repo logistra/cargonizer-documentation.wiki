@@ -106,4 +106,65 @@ response = http.execute();
 ```
 
 
+## Generating waybill and goods declaration
+|||
+|---|---|
+|Endpoint|/printers|
+|[Formats](Sending-Requests#formats)|XML, JSON|
+|[Authentication](Authentication) required?|Yes|
+|[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
+
+### Getting waybill as PDF
+
+<sub>_cURL_</sub>
+```bash
+curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/consignments/waybill_pdf?consignment_ids[]=1&consignment_ids[]=2'
+```
+
+<sub>_HTTP_</sub>
+```
+GET /consignments/waybill_pdf?consignment_ids[]=1&consignment_ids[]=2 HTTP/1.1
+Host: cargonizer.no
+X-Cargonizer-Key: 12345
+X-Cargonizer-Sender: 678
+```
+
+<sub>_Pseudocode_</sub>
+```
+http = new HTTPRequest();
+http.method = 'GET';
+http.url = 'https://cargonizer.no/consignments/waybill_pdf?consignment_ids[]=1&consignment_ids[]=2';
+http.queryStringParameters.set('consignment_ids[]', '1');
+http.queryStringParameters.set('consignment_ids[]', '2');
+http.headers.add('X-Cargonizer-Key', '12345');
+http.headers.add('X-Cargonizer-Sender', '678');
+response = http.execute();
+```
+
+### Getting goods declaration as PDF
+
+<sub>_cURL_</sub>
+```bash
+curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/consignments/goods_declaration_pdf?consignment_ids[]=1&consignment_ids[]=2'
+```
+
+<sub>_HTTP_</sub>
+```
+GET /consignments/goods_declaration_pdf?consignment_ids[]=1&consignment_ids[]=2 HTTP/1.1
+Host: cargonizer.no
+X-Cargonizer-Key: 12345
+X-Cargonizer-Sender: 678
+```
+
+<sub>_Pseudocode_</sub>
+```
+http = new HTTPRequest();
+http.method = 'GET';
+http.url = 'https://cargonizer.no/consignments/goods_declaration_pdf?consignment_ids[]=1&consignment_ids[]=2';
+http.queryStringParameters.set('consignment_ids[]', '1');
+http.queryStringParameters.set('consignment_ids[]', '2');
+http.headers.add('X-Cargonizer-Key', '12345');
+http.headers.add('X-Cargonizer-Sender', '678');
+response = http.execute();
+```
 
