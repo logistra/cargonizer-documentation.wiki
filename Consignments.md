@@ -259,6 +259,17 @@ Here is an example, where first the provider is presented and the next tag is na
 </values>
 ```
 
+## Terms of Delivery
+Some shipping products require that Terms of Delivery (TOD) must be specified. This information consists of 4 attributes attached to a `tod` element inside the `consignment` element.
+
+```xml
+<consignment>
+  <tod code="EXW" country="SE" postcode="100 05" city="Stockholm"/>
+</consignment>
+```
+### List of valid TOD codes
+
+
 ## Examples
 Here is an example of a very minimalistic XML
 ```xml
