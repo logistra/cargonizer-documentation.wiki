@@ -6,7 +6,7 @@
 |[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
 
 ## Shipping Cost Estimation
-To be used when you want to estimate the cost of a shipment/consignment. The more accurate the consignment data, the more accurate the price will be. The XML body of the request is 100% identical to the consignments.xml [request body](../Consignments).
+To be used when you want to estimate the cost of a shipment/consignment. The more accurate the consignment data, the more accurate the price will be. The XML body of the request is 100% identical to the consignments.xml [request body](Consignments).
 
 
 ## Usage
@@ -37,7 +37,7 @@ http.body = new File('consignment.xml').read();
 response = http.execute();
 ```
 
-_The contents of consignment_costs.xml are the same as those for [creating a consignment](../Consignments)._
+_The contents of consignment_costs.xml are the same as those for [creating a consignment](Consignments)._
 
 ## Examples
 ### A Minimal consignment_costs.xml
