@@ -10,9 +10,9 @@ The business of shipping is a complicated one, but we try to make it less compli
 
 * Create a consignment, providing the address of A and B, the selected shipping method and parcel information.
 
-* You print the various labels and manifests that accompany the parcels
+* Print the various labels and manifests that accompany the parcels
 
-* When ready, you mark the consignment as ready for transfer. The necessary information is sent to the carrier
+* When ready, mark the consignment as ready for transfer. The necessary information is sent to the carrier
 
 * Depending on the carrier, product and the agreement you have, the packages will either be picked up by the carrier or brought to the carrier by you
 
