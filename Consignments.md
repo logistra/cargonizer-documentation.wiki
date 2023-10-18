@@ -264,7 +264,9 @@ Some shipping products require that Terms of Delivery (TOD) must be specified. T
 
 ```xml
 <consignment>
+  ...
   <tod code="EXW" country="SE" postcode="100 05" city="Stockholm"/>
+  ...
 </consignment>
 ```
 ### List of valid TOD codes
