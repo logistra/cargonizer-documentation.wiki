@@ -25,3 +25,49 @@ In addition to the status code, there will be an error message. If you've reques
   <error>Error 2</error>
 </errors>
 ```
+That is, an `<errors>` element with one or more `<error>` elements containing an error description. In addition, an `<info>` element will be present with information to help debugging what's wrong. It can look something like this:
+```xml
+<errors>
+  <info>
+    <request-id>92bd1c0fb905197d165a515cf82f2a0f</request-id>
+    <user>
+      <id>5432</id>
+      <username>[apiuser@company.com](mailto:apiuser@company.com)</username>
+    </user>
+    <managership>
+      <id>4567</id>
+      <sender>
+        <id>7890</id>
+        <name>Joe's Garage</name>
+      </sender>
+    </managership>
+  </info>
+  <error>Missing transport agreement</error>
+</errors>
+```
+
+## Common errors:
+
+`Missing transport agreement`
+
+> You are trying to create a consignment on a transport agreement that's not active on the account of the api user.
+
+`Product not in transport agreement`
+
+> You are trying to create a consignment with a product identyfier that's not available in the api users account.
+
+`Services er ugyldig`
+
+> You are trying to add freight services that doesnt correspond with the product. Typically trying to add a service from one carrier to another.
+
+`500 Internal Server Error`
+
+> Check your xml. Are all your tags closed? Do you have any typos in the tags? This can also be caused by not escaping offending characters (Characters like &, <,>,",') in your data, causing a crash.
+
+`This action requires a sender to be specified`
+
+> Most likely you have an incorrect SenderID. You can verify your SenderID through [profile.xml](../Authentication).
+
+`This action requires authentication`
+
+> Most likely your API key is wrong, please verify your api key with the account owner.
