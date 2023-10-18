@@ -271,6 +271,19 @@ Some shipping products require that Terms of Delivery (TOD) must be specified. T
 ```
 ### List of valid TOD codes
 
+|code|descripton|
+|---|---|
+|EXW|Ex Works|
+|FCA|Free Carrier seller's premises|
+|CPT|Carriage Paid To buyer's premises|
+|CIP|Carriage and Insurance Paid to buyer's premises|
+|DAT|Delivered At Terminal|
+|DAP|Delivered At Place|
+|DDP|Delivered buyer's premises Duty Paid|
+|FAS|Free alongside ship|
+|FOB|Free on board|
+|CFR|Cost and freight|
+|CIF|Cost insurance and freight|
 
 ## Examples
 Here is an example of a very minimalistic XML
