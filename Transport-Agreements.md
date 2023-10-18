@@ -80,7 +80,7 @@ response = http.execute();
 ```
 
 ## Query String Parameters
-You can filter the returned list of transport agreements by supplying a **carrier** or **product** identifier.
+You can filter the returned list of transport agreements by supplying a `carrier `or `product `identifier.
 A filter will only return transport agreements having the specified parameter. Will speed up response time if you have a lot of transport agreements activated in Cargonizer.
 * carrier
 * product
