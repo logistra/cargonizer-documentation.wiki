@@ -168,3 +168,84 @@ http.headers.add('X-Cargonizer-Sender', '678');
 response = http.execute();
 ```
 
+## PrintsController
+
+|||
+|---|---|
+|Endpoint|/printers|
+|[Formats](Sending-Requests#formats)|JSON|
+|[Authentication](Authentication) required?|Yes|
+|[Sender ID](Authentication#supplying-a-sender-id) required?|No|
+|Requires [DirectPrint](https://logistra.no/01-produkter/directprint.html) physically connected to thermal printer(s)|Yes|
+
+PrintsController enables sending pre-generated PDF/ZPL/EPL content to a printer.
+
+POST /prints
+ 
+**Parameters**
+Required/allowed parameters:
+
+```
+{
+  print: {
+    printer: {
+      id: Integer
+    },
+    data: {
+      type: String['application/pdf' | 'application/x.zpl' | 'application/x.epl']
+      encoding: ?String['base64']
+      content: String
+    }
+  }
+}
+```
+
+encoding is not required, but may be "base64" to indicate content is Base64 encoded.
+ 
+**JSON**
+
+Parameters can be provided through JSON:
+```json
+{
+  "print": {
+    "printer": {"id": 12345}
+    "data": {
+      "type": "application/pdf",
+      "encoding": "base64",
+      "content": "..."
+    }
+  }
+}
+```
+
+encoding is necessarily "base64" with binary data, which can't be represented direcly in JSON.
+
+```bash
+curl
+  -XPOST \
+  -H'Content-Type: application/json' \
+  -H'Accept: application/json' \
+  --data-binary '{"print": {"printer": {...}, "data": {...}}}'
+  'https://cargonizer.no/prints'
+```
+
+**Content as HTTP body**
+
+Content to be printed can be provided directly in HTTP body by setting the Content-Type header appropriately. The value of the header is the type of content to be printed with an optional header param specifying Base64 encoding.
+
+```bash
+curl -XPOST \
+  --data-binary '^XA^FO50,60^A0,200^FDHello^FS^FO50,300^A0,200^FDWorld^FS^XZ' \
+  -H'Content-Type: application/x.zpl' \
+  -H'Accept: application/json' \
+  'https://cargonizer.no/prints?print[printer][id]=12345'
+```
+
+```bash
+curl \
+  -XPOST \
+  --data-binary 'XlhBXkZPNTAsNjBeQTAsMjAwXkZESGVsbG9eRlNeRk81MCwzMDBeQTAsMjAwXkZEV29ybGReRlNeWFoK' \
+  -H'Content-Type: application/x.zpl;encoding=base64' \
+  -H'Accept: application/json' \
+  'https://cargonizer.no/prints?print[printer][id]=12345'
+```
