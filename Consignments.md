@@ -1,21 +1,14 @@
-## Formats
+|||
+|---|---|
+|Endpoint|/consignments.xml|
+|[Formats](Sending-Requests#formats)|XML|
+|[Authentication](Authentication) required?|Yes|
+|[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
 
-* XML
-  * consignments.xml or Accept: application/xml
-
-## Authentication
-See [Authentication](../Authentication)
-- Requires authentication: Yes
-- Requires sender ID: Yes 
 
 ## Create Consignments
 The consignment is what most of the system revolves around. Most other resources are related to consignments in one way or the other. It represents one or more physical parcels that are to be transported, containing information about the parties involved (consignee, consignor), who's transporting it (the carrier), which of the carrier's products you're using and any additional services you want to attach to the consignment.
 
-To create a consignment, use this resource.
-```http
-POST /consignments.xml
-
-```
 
 ## Usage
 Creating a consignment
