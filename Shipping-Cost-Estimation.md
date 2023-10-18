@@ -5,16 +5,6 @@
 |[Authentication](Authentication) required?|Yes|
 |[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
 
-## Formats
-
-* XML
-  * consignment_costs.xml or Accept: application/xml
-
-## Authentication
-See [Authentication](../Authentication)
-- Requires authentication: Yes
-- Requires sender ID: Yes 
-
 ## Shipping Cost Estimation
 To estimate the cost of shipping your goods, use this resource.
 
