@@ -6,11 +6,8 @@
 |[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
 
 ## Shipping Cost Estimation
-To estimate the cost of shipping your goods, use this resource.
+To be used when you want to estimate the cost of a shipment/consignment. The more accurate the consignment data, the more accurate the price will be. The XML body of the request is 100% identical to the consignments.xml [request body](../Consignments).
 
-```http
-POST /consignment_costs.xml
-```
 
 ## Usage
 Requesting a cost estimation for a consignment.
