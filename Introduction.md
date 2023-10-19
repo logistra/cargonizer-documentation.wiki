@@ -14,7 +14,7 @@ Ordersystems, warehouse solutions, or anything else? What about a one-click solu
   * [Service Points](Service-Points)
 
 * Show the freight costs
-  * [Freight costs](Freight-Costs)
+  * [Freight costs](Shipping-Cost-Estimation)
 
 * Create a consignment, providing the shipping addresses, the selected shipping method and parcel information.
   * [Consignments](Consignments)
