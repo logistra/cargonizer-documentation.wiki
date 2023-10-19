@@ -244,6 +244,7 @@ The aditional information is not required, but will help in terms of making a su
    <pickup_location>i.e. Oslo City, second floor.</pickup_location>
    <pickup_location_close_time>17:00</pickup_location_close_time> <!-- Note! Booking must be at least one hour before closing time! -->
    <pickup_instruction>i.e. Ask for Christopher.</pickup_instruction>
+</service>
 ```
 </details>
 
@@ -375,6 +376,7 @@ Postnord requries that you tell what type of Pallet you ship. You need to use on
 <details>
 <summary><em>Postnord - COD </em></summary>
 Only to be used for some export products
+
 ```xml
 <service id="cod">
    <amount>4571</amount>
@@ -386,15 +388,18 @@ Only to be used for some export products
    <iban>987654321</iban>
 </service>
 ```
+
 </details>
 
 <details>
 <summary><em>Postnord - Forsikring </em></summary>
 Only to be used for some export products
+
 ```xml
 <service id="tg_insurance">
    <amount>4571</amount>
    <currency>nok</currency>
 </service>
 ```
+
 </details>
