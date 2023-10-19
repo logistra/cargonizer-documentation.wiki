@@ -11,7 +11,7 @@ Ordersystems, warehouse solutions, or anything else? What about a one-click solu
   * [Transport Agreements](Transport-Agreements)
 
 * Present a list of possible pickup-points/delivery-stores if the shipping product requires one. 
-  * [ServicePartners/Pickup Points](ServicePartners)
+  * [Service Points](Service-Points)
 
 * Show the freight costs
   * [Freight costs](Freight-Costs)
