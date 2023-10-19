@@ -481,8 +481,7 @@ The Response XML will always return complete information about a consignment. Th
         <!-- URL for address and barocde labels -->
         <waybill-pdf>https://cargonizer.logistra.no/consignments/19.pdf?type=waybill</waybill-pdf>
         <!-- URL for waybill.  -->
-        <tracking-url>https://my.postnord.no/tracking/70727320392974462
-        </racking-url>
+        <tracking-url>https://my.postnord.no/tracking/70727320392974462</tracking-url>
         <!-- URL to be used to Track & Trace the consignment  -->
         <cost-estimate>
             <!-- Freight costs comes under this element  -->
