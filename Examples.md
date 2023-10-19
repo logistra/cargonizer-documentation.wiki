@@ -174,4 +174,167 @@ Here is the list of `ENUM` values for those fields marked as ENUM above:
 
 `type_of_invoice`: proforma, commercial
 
+Example With Minimum Required Values
+
+```xml
+<service id="dhl_express_electronic_invoice_edi">
+   <reason_for_export>R</reason_for_export>
+   <type_of_export>repair</type_of_export>
+   <invoice_number>74635533</invoice_number>
+   <currency_code>EUR</currency_code>
+   <export_or_import>export</export_or_import>
+   <commercial_or_personal>personal</commercial_or_personal>
+   <invoice_date_time>2023-02-21T12:05</invoice_date_time>
+   <total_goods_value>342.50</total_goods_value>
+   <data>
+          {
+            "items": [
+              {
+                "quantity": 300,
+                "unit_value": 0.5,
+                "sub_total_value": 150,
+                "net_weight": 10
+              }
+            ]
+          }
+   </data>
+</service>
+```
+</details>
+<details>
+<summary><em>DHL Express - Tollverdi</em></summary>
+
+```xml
+<service id="dhl_express_customs_value">
+   <amount>670.00</amount> <!-- REQUIRED -->
+   <currency>EUR</currency> <!-- REQUIRED -->
+   <paid_by_custno>3252252</paid_by_custno>
+</service>
+```
+</details>
+
+
+<details>
+<summary><em>DHL Express - Forsikring</em></summary>
+
+```xml
+<service id="dhl_express_insurance">
+   <amount>670.00</amount> <!-- REQUIRED -->
+   <currency>eur</currency> 
+</service>
+```
+</details>
+
+
+<details>
+<summary><em>DHL Express - Booking / Pickup</em></summary>
+
+The aditional information is not required, but will help in terms of making a successful booking/pickup. DHL Express does not notify the sender if any requirements in terms of time, as described below, are not fulfillled. The booking will simply fail.
+
+```xml
+<service id="dhl_express_pickup">
+   <pickup_time>2022-09-22T13:00</pickup_time> <!-- Note! It must be at least one hour until pickup is booked! -->
+   <pickup_location>i.e. Oslo City, second floor.</pickup_location>
+   <pickup_location_close_time>17:00</pickup_location_close_time> <!-- Note! Booking must be at least one hour before closing time! -->
+   <pickup_instruction>i.e. Ask for Christopher.</pickup_instruction>
+```
+</details>
+
+
+<details>
+<summary><em>Postnord - Groupage Return</em></summary>
+
+
+These parties are mandatory
+
+```xml
+<consignment>
+  ...
+  <product>stykkgods_innland_booking_me</product>
+  ...
+  <parts>
+    <consignee freight_payer="true">
+      <customer-number>3252512</customer-number>
+      <name>Mitt Firma AS</name>
+      <country>NO</country>
+      <postcode>6412</postcode>
+      <city>Molde</city>
+    </consignee>
+
+    <pickup_address>
+      <name>Lagerplassen</name>
+      <address1>Lagerveien 34</address1>
+      <country>NO</country>
+      <postcode>0068</postcode>
+      <city>Oslo</city>
+    </pickup_address>
+  </parts>
+</consignment>
+
+</parts>
+
+```
+</details>
+
+<details>
+<summary><em>Postnord - Groupage Pickup-Delivery</em></summary>
+
+
+These parties are mandatory
+
+```xml
+<consignment>
+  ...
+  <product>stykkgods_innland_booking_other</product>
+  ...
+  <parts>
+    <consignee>
+      <name>Leveringsfirma AS</name>
+      <country>NO</country>
+      <postcode>1338</postcode>
+      <city>Sandvika</city>
+    </consignee>
+
+    <pickup_address>
+      <name>Lagerplassen</name>
+      <address1>Lagerveien 34</address1>
+      <country>NO</country>
+      <postcode>1412</postcode>
+      <city>Sofiemyr</city>
+    </pickup_address>
+
+    <freight_payer_address>
+      <customer-number>3252512</customer-number>
+      <name>Mitt Firma AS</name>
+      <address1>Betalerveien 34</address1>
+      <country>NO</country>
+      <postcode>0068</postcode>
+      <city>Oslo</city>
+    </freight_payer_address>
+
+  </parts>
+</consignment>
+```
+</details>
+
+<details>
+<summary><em>Postnord - Pallet</em></summary>
+
+Postnord requries that you tell what type of Pallet you ship. You need to use one of these:
+
+```xml
+<consignment>
+  ...
+  <product>tg_pall</product>
+  ...
+  <items>
+    <item type="palette" .....></item>
+    <item type="1_4_palette" ....></item>
+    <item type="1_2_palette" ....></item>
+    <item type="1_1_palette" ....></item>
+    <item type="x_palette" ....></item>
+  </items>
+  ...
+</consignment>
+```
 </details>
