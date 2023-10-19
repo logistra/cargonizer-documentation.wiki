@@ -8,18 +8,20 @@ Ordersystems, warehouse solutions, or anything else? What about a one-click solu
 ### Suggested steps:
 
 * Present a list of all shipping methods to let you or your customer select from.
-  * [Transport Agreements]("TransportAgreements")
+  * [Transport Agreements](Transport-Agreements)
 
 * Present a list of possible pickup-points/delivery-stores if the shipping product requires one. 
+  * [ServicePartners/Pickup Points](ServicePartners)
 
 * Show the freight costs
+  * [Freight costs](Freight-Costs)
 
-* Create a consignment, providing the address of A and B, the selected shipping method and parcel information.
+* Create a consignment, providing the shipping addresses, the selected shipping method and parcel information.
+  * [Consignments](Consignments)
 
 * Print the various labels and manifests that accompany the parcels
+  * [Printing](Printing)
 
 * When ready, mark the consignment as ready for transfer. The necessary information is sent to the carrier
+  * [todo](todo)
 
-* Depending on the carrier, product and the agreement you have, the packages will either be picked up by the carrier or brought to the carrier by you
-
-* The consignment is now under way to point B. You may now track its progress all the way to point B.
