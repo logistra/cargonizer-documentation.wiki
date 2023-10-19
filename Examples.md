@@ -338,3 +338,56 @@ Postnord requries that you tell what type of Pallet you ship. You need to use on
 </consignment>
 ```
 </details>
+
+<details>
+<summary><em>Postnord - Utleveringsforbehold</em></summary>
+
+```xml
+<service id="tg_giro">
+  <amount>4571</amount>
+  <currency>NOK</currency>
+  <kid>1000076353545222</kid> <-- optional -->
+  <account_number>40542312211</account_number>
+</service>
+
+```
+</details>
+
+<details>
+<summary><em>Postnord - Etterkrav </em></summary>
+
+```xml
+<service id="tg_etterkrav">
+  <amount>4571</amount>
+  <currency>NOK</currency>
+  <kid>1000076353545222</kid> <-- optional -->
+</service>
+```
+</details>
+
+<details>
+<summary><em>Postnord - COD </em></summary>
+Only to be used for some export products
+```xml
+<service id="cod">
+   <amount>4571</amount>
+   <currency>EUR</currency>
+   <transaction_id>1000076353545222</transaction_id> <-- optional -->
+   <account_number>40542312211</account_number>
+   <account_type></account_type>
+   <bic>DABAIE2D</bic>
+   <iban>987654321</iban>
+</service>
+```
+</details>
+
+<details>
+<summary><em>Postnord - Forsikring </em></summary>
+Only to be used for some export products
+```xml
+<service id="tg_insurance">
+   <amount>4571</amount>
+   <currency>nok</currency>
+</service>
+```
+</details>
