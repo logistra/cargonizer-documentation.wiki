@@ -1,4 +1,4 @@
-The business of shipping is a complicated one, can be complicated. A simple use case goes something like this: You want to send parcels from point A to point B. Often, A is you and B is your customer. You may want to know what it's going to cost you and maybe present that price to your customer. You put this into our system, which takes care of the nitty gritty of it, and you deliver or someone picks up the parcels for you.
+The business of shipping is a complicated one, but we've done everything we can to make it easy. Any questions? Just send us an [contact us](https://logistra.no/contact) to post@logistra.no
 
 If you're developing a webshop, some shipping information may be presented to the buyers whilst other shipping operations is performed backend by employees. Our API resources should provide you with everything you need for a complete freight solution in your webshop. 
 
