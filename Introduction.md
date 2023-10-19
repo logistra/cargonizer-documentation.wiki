@@ -2,7 +2,7 @@ The business of shipping is a complicated one, but we've done everything we can 
 
 If you're developing a webshop, some shipping information may be presented to the buyers whilst other shipping operations is performed during order management. Our API resources should provide you with everything you need for a complete freight solution in your webshop. 
 
-Ordersystems, warehouse solutions, or anything else? What about a one-click solution? Many developers of such systems, has done this already, using our API resources. When you're done, you have access to 600+ carriers in your own system. That's alot better than 600 different API integrations...
+Ordersystems, warehouse solutions, or anything else? What about a one-click shipment booking functionality? Many developers of such systems, has done this already, using our API resources. When you're done, you have access to 600+ carriers in your own system. That's alot better than 600 different API integrations...
 
 
 ### Suggested steps:
