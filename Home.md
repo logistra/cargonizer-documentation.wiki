@@ -4,4 +4,4 @@
 
 1. Read the [introduction](Introduction)
 2. Familiarize yourself with the [transport terminology](Definitions)
-3. 
+3. [Learn](Sending-Requests) how our REST XML/JSON APIs works
