@@ -1,3 +1,10 @@
+A few shipping products and services do require additional input from the user. A few of those special cases are illustrated with examples here. Please contact us if you are going to use such a service that is not listed here. Most other services has no other attributes.They are only specified with an id attribute on the `<service>` element like this: 
+
+```xml
+<service id="postnord_notification_sms" />
+```
+
+
 <details>
 <summary><em>Bring - Betale ved utlevering (COD)</em></summary>
 
