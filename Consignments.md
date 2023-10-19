@@ -228,7 +228,7 @@ response = http.execute();
             <service id="postnord_notification_email" />
             <service id="postnord_notification_sms" />
             <!-- 
-                id:     Required. An ID that identifies the service. Use transpot_agreements.xml to see id of possible services.
+                id:     Required. An ID that identifies the service. Use transport_agreements resource to see id of possible services.
             -->
         </services>
         <references>
@@ -253,7 +253,7 @@ Here is an example, where first the provider is presented and the next tag is na
 ```xml
 <values>
   <value name="provider" value="Logistra AS" />
-  <value name="provider-email" value="[post@logistra.no](mailto:post@logistra.no)" />
+  <value name="provider-email" value="post@logistra.no" />
   <value name="orderno" value="123" />
   <value name="deliveryno" value="8765" />
 </values>
