@@ -12,7 +12,7 @@
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XGET -H'X-Cargonizer-Key: 12345' 'https://cargonizer.no/printers.json'
+curl -g -XGET -H'X-Cargonizer-Key: 12345' 'https://api.cargonizer.no/printers.json'
 ```
 
 <sub>_HTTP_</sub>
@@ -26,7 +26,7 @@ X-Cargonizer-Key: 12345
 ```
 http = new HTTPRequest();
 http.method = 'GET';
-http.url = 'https://cargonizer.no/printers.json';
+http.url = 'https://api.cargonizer.no/printers.json';
 http.headers.add('X-Cargonizer-Key', '12345');
 response = http.execute();
 ```
@@ -47,7 +47,7 @@ Labels can be sent directly to a registered printer, or they can be downloaded a
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XPOST -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/consignments/label_direct?printer_id=123&consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4'
+curl -g -XPOST -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/consignments/label_direct?printer_id=123&consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4'
 ```
 
 <sub>_HTTP_</sub>
@@ -61,7 +61,7 @@ X-Cargonizer-Key: 12345 X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'POST';
-http.url = 'https://cargonizer.no/consignments/label_direct?printer_id=123&consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4';
+http.url = 'https://api.cargonizer.no/consignments/label_direct?printer_id=123&consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4';
 http.queryStringParameters.set('printer_id', '123');
 http.queryStringParameters.set('consignment_ids[]', '1');
 http.queryStringParameters.set('consignment_ids[]', '2');
@@ -80,7 +80,7 @@ http.headers.add('X-Cargonizer-Key', '12345');http.headers.add('X-Cargonizer-Sen
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/consignments/label_pdf?consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4'
+curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/consignments/label_pdf?consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4'
 ```
 
 <sub>_HTTP_</sub>
@@ -95,7 +95,7 @@ X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'GET';
-http.url = 'https://cargonizer.no/consignments/label_pdf?consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4';
+http.url = 'https://api.cargonizer.no/consignments/label_pdf?consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4';
 http.queryStringParameters.set('consignment_ids[]', '1');
 http.queryStringParameters.set('consignment_ids[]', '2');
 http.queryStringParameters.set('piece_ids[]', '3');
@@ -118,7 +118,7 @@ response = http.execute();
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/consignments/waybill_pdf?consignment_ids[]=1&consignment_ids[]=2'
+curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/consignments/waybill_pdf?consignment_ids[]=1&consignment_ids[]=2'
 ```
 
 <sub>_HTTP_</sub>
@@ -133,7 +133,7 @@ X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'GET';
-http.url = 'https://cargonizer.no/consignments/waybill_pdf?consignment_ids[]=1&consignment_ids[]=2';
+http.url = 'https://api.cargonizer.no/consignments/waybill_pdf?consignment_ids[]=1&consignment_ids[]=2';
 http.queryStringParameters.set('consignment_ids[]', '1');
 http.queryStringParameters.set('consignment_ids[]', '2');
 http.headers.add('X-Cargonizer-Key', '12345');
@@ -145,7 +145,7 @@ response = http.execute();
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/consignments/goods_declaration_pdf?consignment_ids[]=1&consignment_ids[]=2'
+curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/consignments/goods_declaration_pdf?consignment_ids[]=1&consignment_ids[]=2'
 ```
 
 <sub>_HTTP_</sub>
@@ -160,7 +160,7 @@ X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'GET';
-http.url = 'https://cargonizer.no/consignments/goods_declaration_pdf?consignment_ids[]=1&consignment_ids[]=2';
+http.url = 'https://api.cargonizer.no/consignments/goods_declaration_pdf?consignment_ids[]=1&consignment_ids[]=2';
 http.queryStringParameters.set('consignment_ids[]', '1');
 http.queryStringParameters.set('consignment_ids[]', '2');
 http.headers.add('X-Cargonizer-Key', '12345');
@@ -227,7 +227,7 @@ curl
   -H'Content-Type: application/json' \
   -H'Accept: application/json' \
   --data-binary '{"print": {"printer": {...}, "data": {...}}}'
-  'https://cargonizer.no/prints'
+  'https://api.cargonizer.no/prints'
 ```
 
 **Content as HTTP body**
@@ -239,7 +239,7 @@ curl -XPOST \
   --data-binary '^XA^FO50,60^A0,200^FDHello^FS^FO50,300^A0,200^FDWorld^FS^XZ' \
   -H'Content-Type: application/x.zpl' \
   -H'Accept: application/json' \
-  'https://cargonizer.no/prints?print[printer][id]=12345'
+  'https://api.cargonizer.no/prints?print[printer][id]=12345'
 ```
 
 ```bash
@@ -248,5 +248,5 @@ curl \
   --data-binary 'XlhBXkZPNTAsNjBeQTAsMjAwXkZESGVsbG9eRlNeRk81MCwzMDBeQTAsMjAwXkZEV29ybGReRlNeWFoK' \
   -H'Content-Type: application/x.zpl;encoding=base64' \
   -H'Accept: application/json' \
-  'https://cargonizer.no/prints?print[printer][id]=12345'
+  'https://api.cargonizer.no/prints?print[printer][id]=12345'
 ```
