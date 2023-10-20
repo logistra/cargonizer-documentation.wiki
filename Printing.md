@@ -45,6 +45,8 @@ Labels can be sent directly to a registered printer, or they can be downloaded a
 
 ### Sending labels to a printer
 
+**Note:** If you plan to print in bulk, you must make one single call and enter the shipments as an array. Then you will have a guarantee for a single print job where the labels come out in the same order. Do not print one label at a time as you may get the order wrong and labels (print jobs) may disappear.
+
 <sub>_cURL_</sub>
 ```bash
 curl -g -XPOST -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/consignments/label_direct?printer_id=123&consignment_ids[]=1&consignment_ids[]=2&piece_ids[]=3&piece_ids[]=4'
@@ -70,7 +72,7 @@ http.queryStringParameters.set('piece_ids[]', '4');
 http.headers.add('X-Cargonizer-Key', '12345');http.headers.add('X-Cargonizer-Sender: 678');response = http.execute();
 ```
 
-## Getting labels as PDF
+### Getting labels as PDF
 |||
 |---|---|
 |Endpoint|/printers|
