@@ -2,7 +2,7 @@
 
 |||
 |---|---|
-|Endpoint|/printers|
+|Endpoint|/consignments/transfer|
 |[Authentication](Authentication) required?|Yes|
 |[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
 
@@ -17,7 +17,7 @@ We **strongly** recommend you to supply many consignment id's in each call/trans
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XPOST -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'http://cargonizer.logistra.no/consignments/transfer?consignment_ids[]=5077&consignment_ids[]=590742'
+curl -g -XPOST -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.logistra.no/consignments/transfer?consignment_ids[]=5077&consignment_ids[]=590742'
 ```
 
 <sub>_HTTP_</sub>
@@ -31,7 +31,7 @@ X-Cargonizer-Key: 12345 X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'POST';
-http.url = 'https://cargonizer.logistra.no/consignments/transfer;
+http.url = 'https://api.cargonizer.logistra.no/consignments/transfer;
 http.queryStringParameters.set('consignment_ids[]', '134');
 http.queryStringParameters.set('consignment_ids[]', '23');
 http.headers.add('X-Cargonizer-Key', '12345');http.headers.add('X-Cargonizer-Sender: 678');response = http.execute();
