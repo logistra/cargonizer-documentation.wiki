@@ -23,5 +23,5 @@ Ordersystems, warehouse solutions, or anything else? What about a one-click ship
   * [Printing](Printing)
 
 * When ready, mark the consignment as ready for transfer. The necessary information is sent to the carrier
-  * [todo](todo)
+  * [Transfers](Transfers)
 
