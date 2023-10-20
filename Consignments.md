@@ -15,7 +15,7 @@ Creating a consignment
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XPOST -d@consignment.xml -H'Content-Type: application/xml' -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/consignments.xml'
+curl -g -XPOST -d@consignment.xml -H'Content-Type: application/xml' -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/consignments.xml'
 ```
 
 <sub>_HTTP_</sub>
@@ -32,7 +32,7 @@ X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'POST';
-http.url = 'https://cargonizer.no/consignments.xml';
+http.url = 'https://api.cargonizer.no/consignments.xml';
 http.headers.add('Content-Type', 'application/xml');
 http.headers.add('X-Cargonizer-Key', '12345');
 http.headers.add('X-Cargonizer-Sender', '678');
@@ -497,5 +497,5 @@ The Response XML will always return complete information about a consignment. Th
 ### Using the Response Values
 Some of the elements in the response XML contains an URL. Those URL’s is only accessible trough an API call. It can not be referenced directly. Here is how to download url values in the response XML:
 ```bash
-curl -H'X-Cargonizer-Key:9d6116ba' -H'X-Cargonizer-Sender:6' -XGET https://cargonizer.logistra.no/consignments/26.pdf
+curl -H'X-Cargonizer-Key:9d6116ba' -H'X-Cargonizer-Sender:6' -XGET https://api.cargonizer.logistra.no/consignments/26.pdf
 ```
