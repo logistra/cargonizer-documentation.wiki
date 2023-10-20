@@ -13,7 +13,7 @@ Getting a list of transport agreements
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/transport_agreements.xml'
+curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/transport_agreements.xml'
 ```
 <sub>_HTTP_</sub>
 ```
@@ -26,7 +26,7 @@ X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'GET';
-http.url = 'https://cargonizer.no/transport_agreements.xml';
+http.url = 'https://api.cargonizer.no/transport_agreements.xml';
 http.headers.add('X-Cargonizer-Key', '12345');
 http.headers.add('X-Cargonizer-Sender', '678');
 response = http.execute();
@@ -89,12 +89,12 @@ A filter will only return transport agreements having the specified parameter. W
 Returning only transport agreements with the carrier Bring
 ```bash
 curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' \
-'https://cargonizer.no/transport_agreements.xml?carrier_id=bring'
+'https://api.cargonizer.no/transport_agreements.xml?carrier_id=bring'
 
 
 ```
 Returning only transport agreements with the produc Servicepakke
 ```bash
 curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' \
-'https://cargonizer.no/transport_agreements.xml?product_id=bring_servicepakke'
+'https://api.cargonizer.no/transport_agreements.xml?product_id=bring_servicepakke'
 ```
