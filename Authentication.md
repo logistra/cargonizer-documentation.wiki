@@ -1,7 +1,7 @@
 To access most resources, you must be authenticated. Authentication is done using an API key associated with your user account; additionally, many resources require that you tell them which sender you represent. Both the API key and sender ID are passed as custom HTTP headers
 
 ## Authenticating your request using your API key
-To authenticate your request, you must supply your API key, a long string of numbers and letters (hexadecimal representation of an integer) that you can find by going to the [Preferences](https://cargonizer.no/profile) pane when you're logged into the Cargonizer web interface. This key is associated with your user account and is a secret (treat it like a password). 
+To authenticate your request, you must supply your API key, a long string of numbers and letters (hexadecimal representation of an integer) that you can find by going to the [Preferences](https://api.cargonizer.no/profile) pane when you're logged into the Cargonizer web interface. This key is associated with your user account and is a secret (treat it like a password). 
 
 You need an Cargonizer Account to get access to you API key. Please [choose a plan and register](https://logistra.no/api-documentation/8-01-produkter/3-cargonizer.html) first, if that's not the case. If you are a developer you can get a test account in our test environment (sandbox) by contacting us [here](https://logistra.no/sandbox-registration).
 
@@ -11,7 +11,7 @@ Example: Requesting your user profile as an XML document
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XGET -H'X-Cargonizer-Key: 12345' 'https://cargonizer.no/profile.xml'
+curl -g -XGET -H'X-Cargonizer-Key: 12345' 'https://api.cargonizer.no/profile.xml'
 ```
 <sub>_HTTP_</sub>
 ```
@@ -24,7 +24,7 @@ X-Cargonizer-Key: 12345
 ```
 http = new HTTPRequest();
 http.method = 'GET';
-http.url = 'https://cargonizer.no/profile.xml';
+http.url = 'https://api.cargonizer.no/profile.xml';
 http.headers.add('X-Cargonizer-Key', '12345');
 response = http.execute();
 ```
@@ -43,7 +43,7 @@ X-Cargonizer-Sender
 Example: Requesting a list of transport agreements for a sender
 <sub>_cURL_<sub>
 ```bash
-curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/transport_agreements.xml'
+curl -g -XGET -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/transport_agreements.xml'
 ```
 
 <sub>_HTTP_</sub>
@@ -58,7 +58,7 @@ X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'GET';
-http.url = 'https://cargonizer.no/transport_agreements.xml';
+http.url = 'https://api.cargonizer.no/transport_agreements.xml';
 http.headers.add('X-Cargonizer-Key', '12345');
 http.headers.add('X-Cargonizer-Sender', '678');
 response = http.execute();
