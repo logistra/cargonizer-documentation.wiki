@@ -14,7 +14,7 @@ Requesting a cost estimation for a consignment.
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XPOST -d@consignment.xml -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://cargonizer.no/consignment_costs.xml'
+curl -g -XPOST -d@consignment.xml -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.no/consignment_costs.xml'
 ```
 
 <sub>_HTTP_</sub>
@@ -30,7 +30,7 @@ X-Cargonizer-Sender: 678
 ```
 http = new HTTPRequest();
 http.method = 'POST';
-http.url = 'https://cargonizer.no/consignment_costs.xml';
+http.url = 'https://api.cargonizer.no/consignment_costs.xml';
 http.headers.add('X-Cargonizer-Key', '12345');
 http.headers.add('X-Cargonizer-Sender', '678');
 http.body = new File('consignment.xml').read();
