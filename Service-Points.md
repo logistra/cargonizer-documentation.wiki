@@ -52,20 +52,20 @@ The API does not require authentication, but it is strongly recommended to both 
 ### Minimal
 
 ```
-GET https://cargonizer.no/service_partners.xml?carrier=bring&country=NO&postcode=1337
+GET https://api.cargonizer.no/service_partners.xml?carrier=bring&country=NO&postcode=1337
 ```
 
 
 ### With product and TA
 
 ```
-GET https://cargonizer.no/service_partners.xml?carrier=bring&product=bring_servicepakke&transport_agreement_id=000&country=NO&postcode=1337
+GET https://api.cargonizer.no/service_partners.xml?carrier=bring&product=bring_servicepakke&transport_agreement_id=000&country=NO&postcode=1337
 ```
 
 The `carrier` parameter can be omitted when `transport_agreement_id` is given, as the carrier can be derived from it.
 
 ```
-GET https://cargonizer.no/service_partners.xml?transport_agreement_id=000&product=bring_servicepakke&country=NO&postcode=1337
+GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=bring_servicepakke&country=NO&postcode=1337
 ```
 
 <details>
@@ -86,19 +86,19 @@ X-Cargonizer-Sender: 1234
 #### Bring `pickupPointType`
 
 ```
-GET https://cargonizer.no/service_partners.xml?transport_agreement_id=000&product=bring_servicepakke&country=NO&postcode=1337&custom[params][pickupPointType]=locker
+GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=bring_servicepakke&country=NO&postcode=1337&custom[params][pickupPointType]=locker
 ```
 
 #### Postnord `typeId`
 
 ```
-GET https://cargonizer.no/service_partners.xml?transport_agreement_id=000&product=postnord_mypack&country=NO&postcode=1337&custom[params][typeId]=2
+GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=postnord_mypack&country=NO&postcode=1337&custom[params][typeId]=2
 ```
 
 #### Helthjem `transportSolutionId` and `shopId`
 
 ```
-GET https://cargonizer.no/service_partners.xml?transport_agreement_id=000&product=helthjem_mypack&country=NO&postcode=1337&custom[params][transportSolutionId]=3&custom[params][shopId]=1234
+GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=helthjem_mypack&country=NO&postcode=1337&custom[params][transportSolutionId]=3&custom[params][shopId]=1234
 ```
 
 
@@ -110,7 +110,7 @@ You may send a POST request to the endpoint with a `Content-Type: applicaiton/js
 curl \
 -XPOST \
 -H'Content-Type: application/json' \
-https://cargonizer.no/service_partners.json \
+https://api.cargonizer.no/service_partners.json \
 -d @- <<'EOF'
 {
   "carrier": "bring",
