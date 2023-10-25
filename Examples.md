@@ -220,6 +220,15 @@ Example With Minimum Required Values
 ```
 </details>
 
+<details>
+<summary><em>DHL Express - Duties & Taxes Paid (DD)</em></summary>
+
+```xml
+<service id="dhl_express_dtp">
+   <paid_by_custno>924232332</paid_by_custno> <!-- Optional -->
+</service>
+```
+</details>
 
 <details>
 <summary><em>DHL Express - Forsikring</em></summary>
