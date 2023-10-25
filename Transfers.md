@@ -17,7 +17,8 @@ We **strongly** recommend you to supply many consignment id's in each call/trans
 
 <sub>_cURL_</sub>
 ```bash
-curl -g -XPOST -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' 'https://api.cargonizer.logistra.no/consignments/transfer?consignment_ids[]=5077&consignment_ids[]=590742'
+curl -g -XPOST -H'X-Cargonizer-Key: 12345' -H'X-Cargonizer-Sender: 678' \
+'https://api.cargonizer.logistra.no/consignments/transfer?consignment_ids[]=5077&consignment_ids[]=590742'
 ```
 
 <sub>_HTTP_</sub>
