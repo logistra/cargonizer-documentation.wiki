@@ -601,3 +601,15 @@ You need an agreement with Schenker to use this service and they inform you what
 
 </details>
 
+
+<details>
+<summary><em>Schenker Utland - Insurance</em></summary>
+
+```xml
+<service id="schenker_insurance">
+   <amount>250.50</amount> <!-- required -->
+   <currency>usd</currency> <!-- required -->
+</service>
+```
+
+</details>
