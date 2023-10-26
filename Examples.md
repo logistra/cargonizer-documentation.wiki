@@ -51,6 +51,22 @@ A few shipping products and services do require additional input from the user. 
 </details>
 
 <details>
+<summary><em>Bring - Tidsvindu for henting og levering</em></summary>
+
+```xml
+<service id="bring2_time_window_delivery">
+  <earliest>2023-08-15T13:00:00</earliest>
+  <latest>2023-08-15T16:00:00</latest> <!-- required -->
+</service>
+
+<service id="bring2_time_window_pickup">
+  <earliest>2023-08-15T13:00:00</earliest> <!-- required -->
+  <latest>2023-08-15T16:00:00</latest>
+</service>
+```
+</details>
+
+<details>
 <summary><em>DHL Express - Electronic Invoice</em></summary>
 
 All possible values shown here. Please contact DHL Express for further details
