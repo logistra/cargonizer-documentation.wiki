@@ -19,6 +19,38 @@ A few shipping products and services do require additional input from the user. 
 </details>
 
 <details>
+<summary><em>Bring - Leveringsdato</em></summary>
+
+```xml
+<service id="bring2_delivery_date">
+  <date>2023-08-27</date> <!-- required -->
+</service>
+```
+</details>
+
+<details>
+<summary><em>Bring - Pallehåndtering</em></summary>
+
+```xml
+<service id="bring2_pallet_handling">
+  <num_pallets>2</num_pallets> <!-- required -->
+</service>
+```
+</details>
+
+<details>
+<summary><em>Bring - Pickup Order</em></summary>
+
+```xml
+<service id="bring2_pickup_order">
+  <date>2023-08-15</date>
+  <time>13:00</time>
+  <message>Ring Paul på lageret</message>
+</service>
+```
+</details>
+
+<details>
 <summary><em>DHL Express - Electronic Invoice</em></summary>
 
 All possible values shown here. Please contact DHL Express for further details
