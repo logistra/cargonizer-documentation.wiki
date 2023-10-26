@@ -460,3 +460,101 @@ Only to be used for some export products
 ```
 
 </details>
+
+<details>
+<summary><em>Schenker Domestic- Enhetskodet gods</em></summary>
+
+```xml
+<service id="schenker_domestic_unit_code">
+   <unit_code>4571</unit_code>
+</service>
+```
+Valid `unit_code` values are:
+* 51
+* 52
+* 53
+* 54
+* 61
+* 71
+
+You need an agreement with Schenker to use this service and they inform you what code to use.
+
+</details>
+
+<details>
+<summary><em>Schenker Domestic - Fix Day</em></summary>
+
+```xml
+<service id="schenker_domestic_fix_day">
+   <date>2023-09-30</date> <!-- required -->
+</service>
+```
+
+</details>
+
+<details>
+<summary><em>Schenker Domestic - Fix Day10</em></summary>
+
+```xml
+<service id="schenker_domestic_fix_day_10">
+   <date>2023-09-30</date> <!-- required -->
+</service>
+```
+
+</details>
+
+<details>
+<summary><em>Schenker Domestic - Fix Day13</em></summary>
+```xml
+<service id="schenker_domestic_fix_day_13">
+   <date>2023-09-30</date> <!-- required -->
+</service>
+```
+
+</details>
+
+<details>
+<summary><em>Schenker Domestic - Fix day delivery</em></summary>
+
+```xml
+<service id="schenker_domestic_fix_day_delivery">
+   <date>2023-09-30</date> <!-- required -->
+</service>
+```
+
+</details>
+
+<details>
+<summary><em>Schenker Domestic - Fix day pick-up</em></summary>
+
+```xml
+<service id="schenker_domestic_fix_day_pickup">
+   <date>2023-09-30</date> <!-- required -->
+</service>
+```
+
+</details>
+
+
+
+<details>
+<summary><em>Schenker Domestic - Plus pick-up</em></summary>
+
+```xml
+<service id="schenker_domestic_plus_pickup">
+   <date>2023-09-30</date> <!-- required -->
+</service>
+```
+
+</details>
+
+<details>
+<summary><em>Schenker Domestic - Return shipment</em></summary>
+
+```xml
+<service id="schenker_domestic_return_private">
+   <date>2023-09-30</date> <!-- required -->
+</service>
+```
+
+</details>
