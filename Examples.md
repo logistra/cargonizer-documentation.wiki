@@ -644,3 +644,38 @@ Valid `leverans_nr` are:
 
 </details>
 
+<details>
+<summary><em>Brevpost - Digitalt frimerke</em></summary>
+
+```xml
+<service id="digital_stamp">
+   <stamp_code>857463522</stamp_code> <!-- required -->
+</service>
+```
+
+</details>
+
+<details>
+<summary><em>Budbilene - Leveringstidspunkt</em></summary>
+
+```xml
+<service id="budbilene_delivery_time">
+   <requested_delivery_time>2023-11-02T12:00:00:00</requested_delivery_time>
+   <requested_pickup_time>2023-11-01T09:30:00</requested_pickup_time> 
+</service>
+```
+
+</details>
+
+
+<details>
+<summary><em>Hurtig-gutta Transport - Leveringstidspunkt</em></summary>
+
+```xml
+<service id="delivery_time">
+   <requested_delivery_time>2023-11-02T12:00:00:00</requested_delivery_time>
+   <requested_pickup_time>2023-11-01T09:30:00</requested_pickup_time> 
+</service>
+```
+
+</details>
