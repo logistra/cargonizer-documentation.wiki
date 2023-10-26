@@ -559,3 +559,45 @@ You need an agreement with Schenker to use this service and they inform you what
 ```
 
 </details>
+
+<details>
+<summary><em>Schenker Utland- Cash On Delivery(COD)</em></summary>
+
+```xml
+<service id="schenker_cod">
+   <amount>2023-09-30</amount> <!-- required -->
+   <currency>
+       <!-- Possible values -->
+       <!-- eur -->
+       <!-- dkk  -->
+       <!-- sek-->
+       <!-- usd -->
+   </currency>
+   <giro_number>87888777666</giro_number>
+   <payee>Name of Payee</payee> <!-- required -->
+   <reference_number>BG456456</reference_number> <!-- required -->
+</service>
+```
+
+</details>
+
+<details>
+<summary><em>Schenker Utland- Fix day</em></summary>
+
+
+```xml
+<service id="schenker_fix_day"> <!-- Fix Day -->
+   <delivery_time>2023-09-30</delivery_time> <!-- required -->
+</service>
+
+<service id="schenker_fix_day_10"> <!-- Fix Day 10 -->
+   <delivery_time>2023-09-30</delivery_time> <!-- required -->
+</service>
+
+<service id="schenker_fix_day_13"> <!-- Fix Day 13 -->
+   <delivery_time>2023-09-30</delivery_time> <!-- required -->
+</service>
+```
+
+</details>
+
