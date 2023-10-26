@@ -505,6 +505,7 @@ You need an agreement with Schenker to use this service and they inform you what
 
 <details>
 <summary><em>Schenker Domestic - Fix Day13</em></summary>
+
 ```xml
 <service id="schenker_domestic_fix_day_13">
    <date>2023-09-30</date> <!-- required -->
