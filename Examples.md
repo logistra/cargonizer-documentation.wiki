@@ -613,3 +613,34 @@ You need an agreement with Schenker to use this service and they inform you what
 ```
 
 </details>
+
+<details>
+<summary><em>Postnord Sverige - Time Agreed Delivery</em></summary>
+
+```xml
+<service id="postnord_leveransanvisning">
+   <leverans_nr>71</leverans_nr>
+</service>
+```
+
+Valid `leverans_nr` are:
+* 71
+* 72
+* 73
+* 74
+* 53
+* 89
+</details>
+
+<details>
+<summary><em>DSV - Temperaturgods</em></summary>
+
+```xml
+<service id="dsv_temp_goods">
+   <temp_max>10</temp_max> <!-- required -->
+   <temp_min>1</temp_min> <!-- required -->
+</service>
+```
+
+</details>
+
