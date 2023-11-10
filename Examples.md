@@ -124,7 +124,7 @@ All possible values shown here. Please contact DHL Express for further details
    <insurance_cost></insurance_cost>
    <total_goods_value>decimal</total_goods_value>
    <currency_code></currency_code>
-   <terms_of_payment></terms_of_payment>
+   <terms_of_payment></terms_of_payment> <!-- REQUIRED -->
    <payer_of_gst_vat></payer_of_gst_vat>
    <duty_taxes_acct>Receiver Will Pay</duty_taxes_acct>
    <duty_tax_billing_service></duty_tax_billing_service>
@@ -248,7 +248,10 @@ Example With Minimum Required Values
                 "quantity": 300,
                 "unit_value": 0.5,
                 "sub_total_value": 150,
-                "net_weight": 10
+                "net_weight": 10,
+                "country_of_origin": "CN",
+                "description": "Batteries",
+                "commodity_code": "FX3000"
               }
             ]
           }
