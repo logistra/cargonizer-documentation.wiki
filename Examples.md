@@ -241,6 +241,7 @@ Example With **Minimum Required** Values
    <commercial_or_personal>personal</commercial_or_personal>
    <invoice_date_time>2023-02-21T12:05</invoice_date_time>
    <total_goods_value>342.50</total_goods_value>
+   <terms_of_payment>DDP</terms_of_payment>
    <data>
           {
             "items": [
