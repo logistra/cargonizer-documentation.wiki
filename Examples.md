@@ -100,7 +100,7 @@ All possible values shown here. Please contact DHL Express for further details
    <bank_settlement_account_usd_eur></bank_settlement_account_usd_eur>
    <bank_settlement_account_rur></bank_settlement_account_rur>
    <bank_name></bank_name>
-   <invoice_number></invoice_number>
+   <invoice_number></invoice_number>  <!-- REQUIRED -->
    <exporter_id></exporter_id>
    <exporter_code></exporter_code>
    <exporter_name>string</exporter_name>
@@ -122,8 +122,8 @@ All possible values shown here. Please contact DHL Express for further details
    <other_charges></other_charges>
    <freight_cost></freight_cost>
    <insurance_cost></insurance_cost>
-   <total_goods_value>decimal</total_goods_value>
-   <currency_code></currency_code>
+   <total_goods_value>decimal</total_goods_value> <!-- REQUIRED -->
+   <currency_code></currency_code> <!-- REQUIRED -->
    <terms_of_payment></terms_of_payment> <!-- REQUIRED -->
    <payer_of_gst_vat></payer_of_gst_vat>
    <duty_taxes_acct>Receiver Will Pay</duty_taxes_acct>
@@ -137,11 +137,11 @@ All possible values shown here. Please contact DHL Express for further details
    <place_of_incoterms>string</place_of_incoterms>
    <signature>string</signature>
    <signature_name>string</signature_name>
-   <invoice_date_time>DateTime: Eks: 2023-02-21T12:05</invoice_date_time>
-   <export_or_import>ENUM</export_or_import>
-   <commercial_or_personal>ENUM</commercial_or_personal>
+   <invoice_date_time>DateTime: Eks: 2023-02-21T12:05</invoice_date_time> <!-- REQUIRED -->
+   <export_or_import>ENUM</export_or_import> <!-- REQUIRED -->
+   <commercial_or_personal>ENUM</commercial_or_personal> <!-- REQUIRED -->
    <origin_eeclaration_text_with_or_without_exporter_id>string</origin_eeclaration_text_with_or_without_exporter_id>
-   <data>
+   <data> <!-- REQUIRED -->
         {
             "items": [
               {
@@ -229,7 +229,7 @@ Here is the list of `ENUM` values for those fields marked as ENUM above:
 
 `type_of_invoice`: proforma, commercial
 
-Example With Minimum Required Values
+Example With **Minimum Required** Values
 
 ```xml
 <service id="dhl_express_electronic_invoice_edi">
