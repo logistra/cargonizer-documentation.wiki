@@ -211,7 +211,7 @@ Parameters can be provided through JSON:
 ```json
 {
   "print": {
-    "printer": {"id": 12345}
+    "printer": {"id": 12345},
     "data": {
       "type": "application/pdf",
       "encoding": "base64",
