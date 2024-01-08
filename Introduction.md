@@ -1,4 +1,4 @@
-The business of shipping is a complicated one, but we've done everything we can to make it easy. Any questions? Please [contact us](https://logistra.io/kontakt-oss).
+The business of shipping is a complicated one, but we've done everything we can to make it easy. Any questions? Please [contact us](https://logistra.no/kontakt-oss).
 
 If you're developing a webshop, some shipping information may be presented to the buyers whilst other shipping operations is performed during order management. Our API resources should provide you with everything you need for a complete freight solution in your webshop. 
 
