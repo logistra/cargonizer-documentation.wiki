@@ -229,6 +229,23 @@ Here is the list of `ENUM` values for those fields marked as ENUM above:
 
 `type_of_invoice`: proforma, commercial
 
+`data`: These keys in items are required
+```json
+{
+    "items": [
+        {
+            "commodity_code": "FX3000",
+            "country_of_origin": "CN",
+            "description": "Batteries",
+            "net_weight": 10,
+            "quantity": 300,
+            "sub_total_value": 150,
+            "unit_value": 0.5
+        }
+    ]
+}
+```
+
 Example With **Minimum Required** Values
 
 ```xml
