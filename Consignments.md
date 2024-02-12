@@ -50,12 +50,12 @@ response = http.execute();
                                     You can use the transport_agreement resource to get a valid 
                                     list of agreements or contact Logistra if this is out of your reach. 
 
-            print:                  Deprecated. It is recommended to implement and use our printing API 
+            print:                  **(Deprecated)**. It is recommended to implement and use our printing API 
                                     and keep this set to "false". Using our printing API will give you a 
                                     better control and it is imperative to use the printing api if the 
                                     sender has more than one DirectPrint.
 
-            estimate:               Optional. If set to “true” Cargonizer will try to calculate the freight costs.
+            estimate:               **(Deprecated)**. Must be set to "false".
         -->
         <booking_request>false</booking_request>
         <!--
