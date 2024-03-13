@@ -3,7 +3,7 @@ To access most resources, you must be authenticated. Authentication is done usin
 ## Authenticating your request using your API key
 To authenticate your request, you must supply your API key, a long string of numbers and letters (hexadecimal representation of an integer) that you can find by going to the [Preferences](https://cargonizer.no/profile) pane when you're logged into the Cargonizer web interface. This key is associated with your user account and is a secret (treat it like a password). 
 
-You need an Cargonizer Account to get access to you API key. Please [choose a plan and register](https://logistra.no/api-documentation/8-01-produkter/3-cargonizer.html) first, if that's not the case. If you are a developer you can get a test account in our test environment (sandbox) by contacting us [here](https://logistra.no/sandbox-registration).
+You need an Cargonizer Account to get access to you API key. Please [choose a plan and register](https://formcrafts.com/a/zugtwyk) first, if that's not the case. If you are a developer you can get a test account in our test environment (sandbox) by contacting us [here](https://www.logistra.no/kontakt-oss).
 
 The HTTP header containing your API key must be named X-Cargonizer-Key, as in the examples below.
 
