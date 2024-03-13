@@ -10,7 +10,7 @@ The path section determines which endpoint and resource type you're working with
 
 `https://api.cargonizer.no/customers`
 
-is used to work with the [Customers](../Customers) endpoint. Referring to a specific resource is done by adding that resource's ID to the URL:
+is used to work with the Customers endpoint. Referring to a specific resource is done by adding that resource's ID to the URL:
 
 `https://api.cargonizer.no/customers/12345`
 
