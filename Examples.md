@@ -276,24 +276,13 @@ Example With **Minimum Required** Values
    </data>
 </service>
 ```
-</details>
-<details>
-<summary><em>DHL Express - Tollverdi</em></summary>
-
-```xml
-<service id="dhl_express_customs_value">
-   <amount>670.00</amount> <!-- REQUIRED -->
-   <currency>EUR</currency> <!-- REQUIRED -->
-   <paid_by_custno>3252252</paid_by_custno>
-</service>
-```
 
 Example of Return Shipment (import)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <consignments>
-    <consignment print="false" transport_agreement="XXXX">
+    <consignment print="false" transport_agreement="27317">
         <product>dhl_express_worldwide_nondoc</product>
         <parts>
             <consignee>
@@ -401,6 +390,17 @@ Example of Return Shipment (import)
 
 ```
 
+</details>
+<details>
+<summary><em>DHL Express - Tollverdi</em></summary>
+
+```xml
+<service id="dhl_express_customs_value">
+   <amount>670.00</amount> <!-- REQUIRED -->
+   <currency>EUR</currency> <!-- REQUIRED -->
+   <paid_by_custno>3252252</paid_by_custno>
+</service>
+```
 
 </details>
 
