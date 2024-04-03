@@ -287,6 +287,121 @@ Example With **Minimum Required** Values
    <paid_by_custno>3252252</paid_by_custno>
 </service>
 ```
+
+Example of Return Shipment (import)
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<consignments>
+    <consignment print="false" transport_agreement="XXXX">
+        <product>dhl_express_worldwide_nondoc</product>
+        <parts>
+            <consignee>
+                <name>Hieu Lie</name>
+                <address1>Sætreberget 22</address1>
+                <country>SE</country>
+                <postcode>12346</postcode>
+                <city>Stockholm</city>
+            </consignee>
+        </parts>
+        <items>
+            <item amount="1" description="test1" type="package"  weight="0.5"/>
+        </items>
+        <tod city="Stockholm" code="DAP" country="SE" postcode="12346"/>
+        <services>
+            <service id="dhl_express_return"/>
+            <service id="dhl_express_customs_value">
+                <amount>6300.00</amount>
+                <currency>nok</currency>
+            </service>
+            <service id="dhl_express_paperless_trade"/>
+            <service id="dhl_express_electronic_invoice_edi">
+                <reason_for_export>U</reason_for_export>
+                <type_of_export>return</type_of_export>
+                <type_of_invoice>commercial</type_of_invoice>
+                <terms_of_payment>DAP</terms_of_payment>
+                <consignor_eori_no>FF9585</consignor_eori_no>
+                <consignor_tax_id_vat_no>EU34443</consignor_tax_id_vat_no>
+                <consignor_ioss_osr_lvg_voec_no>4344444</consignor_ioss_osr_lvg_voec_no>
+                <consignor_ioss_osr_lvg_voec_country>DK</consignor_ioss_osr_lvg_voec_country>
+                <consignee_eori_no>EU77</consignee_eori_no>
+                <consignee_tax_id_vat_no>C3434</consignee_tax_id_vat_no>
+                <billed_to_name>Fredriksons Fabrik</billed_to_name>
+                <billed_to_address1>Gatan 23</billed_to_address1>
+                <billed_to_address2>Utanfør</billed_to_address2>
+                <billed_to_country>SE</billed_to_country>
+                <billed_to_postcode>025652</billed_to_postcode>
+                <billed_to_city>STOCHOLM</billed_to_city>
+                <billed_to_phone>004658585658</billed_to_phone>
+                <billed_to_tax_id_vat_no>SE44</billed_to_tax_id_vat_no>
+                <billed_to_contact_name>Fredirk</billed_to_contact_name>
+                <billed_to_email>billed@billted.to</billed_to_email>
+                <billed_to_eori_no>B4454</billed_to_eori_no>
+                <billed_to_ioss_osr_lvg_voec_no>B78787</billed_to_ioss_osr_lvg_voec_no>
+                <billed_to_ioss_osr_lvg_voec_country>FI</billed_to_ioss_osr_lvg_voec_country>
+                <invoice_number>888888</invoice_number>
+                <exporter_id>99</exporter_id>
+                <exporter_code>FF99FF</exporter_code>
+                <exporter_name>Peder</exporter_name>
+                <exporter_address1>Pedersiten 3</exporter_address1>
+                <exporter_address2></exporter_address2>
+                <exporter_country>SE</exporter_country>
+                <exporter_postcode>87876</exporter_postcode>
+                <exporter_city>sødertelje</exporter_city>
+                <exporter_phone>1111111</exporter_phone>
+                <exporter_contact_name>Per</exporter_contact_name>
+                <exporter_email>per@mail.pp</exporter_email>
+                <exporter_tax_id_vat_no>EX8988</exporter_tax_id_vat_no>
+                <exporter_eori_no>E55555</exporter_eori_no>
+                <exporter_ioss_osr_lvg_voec_no>E121212</exporter_ioss_osr_lvg_voec_no>
+                <exporter_ioss_osr_lvg_voec_country>SE</exporter_ioss_osr_lvg_voec_country>
+                <other_remarks>Intet at meddela</other_remarks>
+                <other_charges>5050</other_charges>
+                <freight_cost>900</freight_cost>
+                <insurance_cost>100</insurance_cost>
+                <currency_code>SEK</currency_code>
+                <total_goods_value>500.00</total_goods_value>
+                <eea_declaration>true</eea_declaration>
+                <authorization_number>65655522</authorization_number>
+                <place_of_incoterms>KØBENHAVN</place_of_incoterms>
+                <invoice_date_time>2023-02-21T12:05</invoice_date_time>
+                <export_or_import>import</export_or_import>
+                <commercial_or_personal>commercial</commercial_or_personal>
+                <origin_eeclaration_text_with_or_without_exporter_id>en lang tekst</origin_eeclaration_text_with_or_without_exporter_id>
+                <data>
+                 {
+                     "items": [
+                       {
+                         "description": "Batteries",
+                         "commodity_code": "BT123",
+                         "quantity": 300,
+                         "unit_value": 0.5,
+                         "sub_total_value": 150,
+                         "net_weight": 10,
+                         "gross_weight": 15,
+                         "country_of_origin": "DK",
+                         "part_number": "NN565",
+                         "eccn_number": "32323",
+                         "sku_number": "sKU45",
+                         "gst_paid": false,
+                         "original_export_date": "2022-01-01",
+                         "original_outbound_carrier": "dhl",
+                         "original_export_tracking_id": "898989898"
+                       }
+                     ]
+                   }
+            </data>
+            </service>
+        </services>
+        <references>
+            <consignor>10007 / 996963</consignor>
+        </references>
+    </consignment>
+</consignments>
+
+```
+
+
 </details>
 
 <details>
