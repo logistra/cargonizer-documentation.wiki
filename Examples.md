@@ -602,7 +602,7 @@ Only to be used for some export products
 
 ```xml
 <service id="schenker_domestic_unit_code">
-   <unit_code>4571</unit_code>
+   <unit_code>51</unit_code>
 </service>
 ```
 Valid `unit_code` values are:
