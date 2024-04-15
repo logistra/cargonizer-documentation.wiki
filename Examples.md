@@ -13,7 +13,7 @@ A few shipping products and services do require additional input from the user. 
   <amount>4571</amount>
   <account>34541024533</account>
   <currency>NOK</currency>
-  <reference>1000076353545222</referenced> <-- Optional -->
+  <reference>1000076353545222</reference> <-- Optional -->
 </service>
 ```
 </details>
