@@ -40,7 +40,7 @@ A few shipping products and services do require additional input from the user. 
 </parts>
 ```
 
-**Note**: If shipping abroad you must include a <customer-number> element. 
+**Note**: If shipping abroad you must include a `<customer-number>` element. 
 This element is also returned from the [Service Point API](Service-Point).
 ```xml
 
