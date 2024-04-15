@@ -622,7 +622,6 @@ Only to be used for some export products
 
 <details>
 <summary><em>Postnord - Forsikring </em></summary>
-Only to be used for some export products
 
 ```xml
 <service id="tg_insurance">
