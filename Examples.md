@@ -39,7 +39,7 @@ A few shipping products and services do require additional input from the user. 
     ...
 </parts>
 
-If shipping abroad you must include a <customer-number> element. This element is also returned from 
+If shipping abroad you must include a <customer-number> element. This element is also returned from [Service Points API](Service-Points)
 
 <service-partner>
     <number>599358</number>
