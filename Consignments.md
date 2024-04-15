@@ -160,6 +160,12 @@ response = http.execute();
                 <number>
                     <!--  Required. Number used to identify the partner. -->
                 </number>
+                <customer-number>
+                    <!--  Required when shipping abroad with a Bring product 
+                          that is eglibe for pickup point/service point. 
+                          Example value: c===0010
+                    -->
+                </customer-number>
                 <name>Extra Brandbu</name>
                 <address1>Torgvegen 3</address1>
                 <postcode>2760</postcode>
