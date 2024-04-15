@@ -589,19 +589,6 @@ Postnord requries that you tell what type of Pallet you ship. You need to use on
 ```
 </details>
 
-<details>
-<summary><em>Postnord - Utleveringsforbehold</em></summary>
-
-```xml
-<service id="tg_giro">
-  <amount>4571</amount>
-  <currency>NOK</currency>
-  <kid>1000076353545222</kid> <-- optional -->
-  <account_number>40542312211</account_number>
-</service>
-
-```
-</details>
 
 <details>
 <summary><em>Postnord - Etterkrav </em></summary>
