@@ -19,6 +19,42 @@ A few shipping products and services do require additional input from the user. 
 </details>
 
 <details>
+<summary><em>Bring - Valgfritt Hentested</em></summary>
+
+```xml
+
+<service id="bring_valgfritt_postkontor" />
+<parts>
+    ...
+    ...
+    <service_partner>
+        <number>2645534</number>
+        <name>Extra Brandbu</name>
+        <address1>Torgvegen 3</address1>
+        <postcode>2760</postcode>
+        <city>BRANDBU</city>
+        <country>NO</country>
+    </service_partner>
+    ...
+    ...
+</parts>
+
+If shipping abroad you must include a <customer-number> element. This element is also returned from 
+
+<service-partner>
+    <number>599358</number>
+    <customer-number>c===0010</customer-number>
+    <name>OKQ8 BORGHOLM</name>
+    <address1>STORGATAN 77</address1>
+    <address2/>
+    <postcode>38734</postcode>
+    <city>Borgholm</city>
+    <country>SE</country>
+</service-partner>
+```
+</details>
+
+<details>
 <summary><em>Bring - Leveringsdato</em></summary>
 
 ```xml
