@@ -21,9 +21,10 @@ A few shipping products and services do require additional input from the user. 
 <details>
 <summary><em>Bring - Valgfritt Hentested</em></summary>
 
+### Domestic Shipments
 ```xml
 
-<service id="bring_valgfritt_postkontor" />
+<service id="bring2_choice_of_pickup_point" />
 <parts>
     ...
     ...
@@ -40,20 +41,29 @@ A few shipping products and services do require additional input from the user. 
 </parts>
 ```
 
-**Note**: If shipping abroad you must include a `<customer-number>` element. 
+### Abroad Shipments
+**Note**: When shipping abroad you must include a `<customer-number>` element. 
 This element is also returned from the [Service Point API](Service-Points).
 ```xml
 
-<service-partner>
-    <number>599358</number>
-    <customer-number>c===0010</customer-number>
-    <name>OKQ8 BORGHOLM</name>
-    <address1>STORGATAN 77</address1>
-    <address2/>
-    <postcode>38734</postcode>
-    <city>Borgholm</city>
-    <country>SE</country>
-</service-partner>
+<service id="bring_valgfritt_postkontor" />
+<parts>
+    ...
+    ...
+    <service-partner>
+        <number>599358</number>
+        <customer-number>c===0010</customer-number>
+        <name>OKQ8 BORGHOLM</name>
+        <address1>STORGATAN 77</address1>
+        <address2/>
+        <postcode>38734</postcode>
+        <city>Borgholm</city>
+        <country>SE</country>
+    </service-partner>
+    ....
+    ....
+</parts>
+
 ```
 </details>
 
