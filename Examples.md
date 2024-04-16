@@ -78,6 +78,23 @@ This element is also returned from the [Service Point API](Service-Points).
 </details>
 
 <details>
+<summary><em>Bring - Tilleggsforsikring</em></summary>
+
+```xml
+<service id="bring2_optional_insurance" />
+
+```
+In addition you must add insurance amount and item description:
+```xml
+<items>
+    <item type="package" amount="1" weight="1" description="Handbags" insurance_amount="890" />
+</items>
+
+```
+
+</details>
+
+<details>
 <summary><em>Bring - Pallehåndtering</em></summary>
 
 ```xml
