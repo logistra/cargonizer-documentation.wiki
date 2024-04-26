@@ -3,9 +3,9 @@
 |||
 |---|---|
 |Endpoint|/printers|
-|[Formats](Sending-Requests#formats)|XML, JSON|
-|[Authentication](Authentication) required?|Yes|
-|[Sender ID](Authentication#supplying-a-sender-id) required?|No|
+|[Formats](../Sending-Requests#formats)|XML, JSON|
+|[Authentication](../Authentication) required?|Yes|
+|[Sender ID](../Authentication#supplying-a-sender-id) required?|No|
 |Requires [DirectPrint](https://www.logistra.no/kunderessurser/directprint) physically connected to thermal printer(s)|No|
 
 ### Getting a list of all printers
