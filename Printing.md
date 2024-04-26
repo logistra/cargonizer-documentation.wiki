@@ -113,7 +113,7 @@ response = http.execute();
 |||
 |---|---|
 |Endpoint|/waybill_pdf|
-|[Formats](Sending-Requests#formats)|XML, JSON|
+|[Formats](Sending-Requests#formats)|PDF|
 |[Authentication](Authentication) required?|Yes|
 |[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
 
@@ -147,7 +147,7 @@ response = http.execute();
 |||
 |---|---|
 |Endpoint|/goods_declaration_pdf|
-|[Formats](Sending-Requests#formats)|XML, JSON|
+|[Formats](Sending-Requests#formats)|PDF|
 |[Authentication](Authentication) required?|Yes|
 |[Sender ID](Authentication#supplying-a-sender-id) required?|Yes|
 
