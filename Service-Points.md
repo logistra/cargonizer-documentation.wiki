@@ -98,7 +98,7 @@ GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&pr
 #### Helthjem `transportSolutionId` and `shopId`
 
 ```
-GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=helthjem_mypack&country=NO&postcode=1337&custom[params][transportSolutionId]=3&custom[params][shopId]=1234
+GET https://api.cargonizer.no/service_partners.xml?carrier=helthjem&product=helthjem_mypack&country=NO&postcode=1337&custom[params][transportSolutionId]=3&custom[params][shopId]=1234
 ```
 
 
