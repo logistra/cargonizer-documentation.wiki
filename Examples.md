@@ -293,7 +293,7 @@ Here is the list of `ENUM` values for those fields marked as ENUM above:
 
 `export_or_import`: import, export 
 
-`type_of_invoice`: proforma, commercial
+`type_of_invoice`: proforma, commercial (Currently DHL Express only supports 'commercial')
 
 `data`: These keys in items are required
 ```json
@@ -318,6 +318,7 @@ Example With **Minimum Required** Values
 <service id="dhl_express_electronic_invoice_edi">
    <reason_for_export>R</reason_for_export>
    <type_of_export>repair</type_of_export>
+   <type_of_invoice>commercial</type_of_invoice>
    <invoice_number>74635533</invoice_number>
    <currency_code>EUR</currency_code>
    <export_or_import>export</export_or_import>
