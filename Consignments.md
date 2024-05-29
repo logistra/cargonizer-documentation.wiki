@@ -183,7 +183,7 @@ response = http.execute();
             <!-- 
                 Required. Each parcel comes under this node.
              -->
-            <item type="package" amount="1" weight="1" volume="15" description="Varer"/>
+            <item type="package" amount="1" weight="1" volume="15" description="Varer">
             <!--
                     type:           Required. Type of parcel. Available parcel types for each carrier 
                                     and product are found in the response of transport-agreements.xml.
@@ -210,24 +210,25 @@ response = http.execute();
 
                     description:    Optional. A description of the content inside this parcel(s).
                 -->
-            <dangerous_goods  amount="2" gross_weight="2" labels="3.1" net_weight="1" 
+                <dangerous_goods  amount="2" gross_weight="2" labels="3.1" net_weight="1" 
                                     description="WETTED with not less than 40% water, or mixture of alcohol and water, by mass" 
                                     name="MANNITOL HEXANITRATE (NITROMANNITE)"                                     
                                     packing_group="2" points="50" tunnel_code="(B/C)" 
                                     type="Plastkanne" un_number="3421"/>
-            <!-- Only to be used if item contains dangerous goods (ADR)
-                name:           Required. Also referred to as technical name.
-                type:           Optional. Description of the packing
-                amount:         Optional. Number of GDS items.
-                description:    Optional. Additional ADR information/n.o.s etc.
-                un_number:      Required. International UN number 
-                tunnel_code:    Required. Tunnel code
-                labels:         Required. Also referred to as hazard class
-                packing_group:  Optional. Valid values: 1, 2, 3 or in Roman numerals (I, II, III)
-                gross_weight:   Optional. Gross weight of ADR items
-                net_weight:     Required. Net weight of ADR items
-                points:         Optional. Points
-            -->      
+                <!-- Only to be used if item contains dangerous goods (ADR)
+                    name:           Required. Also referred to as technical name.
+                    type:           Optional. Description of the packing
+                    amount:         Optional. Number of GDS items.
+                    description:    Optional. Additional ADR information/n.o.s etc.
+                    un_number:      Required. International UN number 
+                    tunnel_code:    Required. Tunnel code
+                    labels:         Required. Also referred to as hazard class
+                    packing_group:  Optional. Valid values: 1, 2, 3 or in Roman numerals (I, II, III)
+                    gross_weight:   Optional. Gross weight of ADR items
+                    net_weight:     Required. Net weight of ADR items
+                    points:         Optional. Points
+                -->   
+            </item>   
         </items>
         <services>
             <!-- Optional. Additional transport services must be specified here. Not all transport products supports services. -->
