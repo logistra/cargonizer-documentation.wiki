@@ -63,6 +63,17 @@ GET https://api.cargonizer.no/service_partners.xml?carrier=postnord&product=post
 
 ### Helthjem - Hentepakke
 **Please note!** This carrier requires Transport Agreement ID. Use of Transport Agreement ID requires [Authentication](authentication).
+<details>
+<summary><em>Authentication required</em></summary>
+
+Using `transport_agreement_id` requires authentication and a Sender ID.
+
+```http
+GET /service_partners.json?transport_agreement_id=000&product=helthjem_hentepakke&country=NO&postcode=1337&address=Kadettangen 14
+X-Cargonizer-Key: 1234567890
+X-Cargonizer-Sender: 1234
+```
+</details>
 ```
 GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=123&country=NO&product=helthjem_hentepakke&carrier=helthjem&postcode=1337&address=Kadettangen 14
 ```
