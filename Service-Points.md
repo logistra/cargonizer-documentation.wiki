@@ -74,6 +74,7 @@ X-Cargonizer-Key: 1234567890
 X-Cargonizer-Sender: 1234
 ```
 </details>
+
 ```
 GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=123&country=NO&product=helthjem_hentepakke&carrier=helthjem&postcode=1337&address=Kadettangen 14
 ```
