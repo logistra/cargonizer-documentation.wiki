@@ -49,10 +49,22 @@ In particular, some custom parameters are passed through to the carrier's API us
 
 The API does not require authentication, but it is strongly recommended to both authenticate and provide a Sender ID for more functionality and accuracy.
 
-### Typical
+### Bring - Pakke til hentested
 
 ```
-GET https://api.cargonizer.no/service_partners.xml?carrier=bring&country=NO&postcode=1337&address=Kadettangen 14
+GET https://api.cargonizer.no/service_partners.xml?carrier=bring&product=bring2_parcel_pickup_point&country=NO&postcode=1337&address=Kadettangen 14
+```
+
+### Postnord - MyPack Box
+
+```
+GET https://api.cargonizer.no/service_partners.xml?carrier=postnord&product=postnord_mypack_small&country=NO&postcode=1337&address=Kadettangen 14
+```
+
+### Helthjem - Hentepakke
+**Please note!** This carrier requires Transport Agreement ID. Use of Transport Agreement ID requires [Authentication](authentication).
+```
+GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=123&country=NO&product=helthjem_hentepakke&carrier=helthjem&postcode=1337&address=Kadettangen 14
 ```
 
 
