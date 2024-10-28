@@ -83,13 +83,13 @@ GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=123&co
 ### With product and TA
 
 ```
-GET https://api.cargonizer.no/service_partners.xml?carrier=bring&product=bring_servicepakke&transport_agreement_id=000&country=NO&postcode=1337&address=Kadettangen 14
+GET https://api.cargonizer.no/service_partners.xml?carrier=bring&product=bring2_parcel_pickup_point&transport_agreement_id=000&country=NO&postcode=1337&address=Kadettangen 14
 ```
 
 The `carrier` parameter can be omitted when `transport_agreement_id` is given, as the carrier can be derived from it.
 
 ```
-GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=bring_servicepakke&country=NO&postcode=1337&address=Kadettangen 14
+GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=bring2_parcel_pickup_point&country=NO&postcode=1337&address=Kadettangen 14
 ```
 
 <details>
@@ -98,7 +98,7 @@ GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&pr
 Using `transport_agreement_id` requires authentication and a Sender ID.
 
 ```http
-GET /service_partners.json?transport_agreement_id=000&product=bring_servicepakke&country=NO&postcode=1337&address=Kadettangen 14
+GET /service_partners.json?transport_agreement_id=000&product=bring2_parcel_pickup_point&country=NO&postcode=1337&address=Kadettangen 14
 X-Cargonizer-Key: 1234567890
 X-Cargonizer-Sender: 1234
 ```
@@ -110,7 +110,7 @@ X-Cargonizer-Sender: 1234
 #### Bring `pickupPointType`
 
 ```
-GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=bring_servicepakke&country=NO&postcode=1337&address=Kadettangen 14&custom[params][pickupPointType]=locker
+GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=000&product=bring2_parcel_pickup_point&country=NO&postcode=1337&address=Kadettangen 14&custom[params][pickupPointType]=locker
 ```
 
 #### Postnord `typeId`
