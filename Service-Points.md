@@ -52,7 +52,7 @@ The API does not require authentication, but it is strongly recommended to both 
 ### Bring - Pakke til hentested
 
 ```
-GET https://api.cargonizer.no/service_partners.xml?carrier=bring&product=bring2_parcel_pickup_point&country=NO&postcode=1337&address=Kadettangen 14
+GET https://api.cargonizer.no/service_partners.xml?carrier=bring2&product=bring2_parcel_pickup_point&country=NO&postcode=1337&address=Kadettangen 14
 ```
 
 ### Postnord - MyPack Box
@@ -83,7 +83,7 @@ GET https://api.cargonizer.no/service_partners.xml?transport_agreement_id=123&co
 ### With product and TA
 
 ```
-GET https://api.cargonizer.no/service_partners.xml?carrier=bring&product=bring2_parcel_pickup_point&transport_agreement_id=000&country=NO&postcode=1337&address=Kadettangen 14
+GET https://api.cargonizer.no/service_partners.xml?carrier=bring2&product=bring2_parcel_pickup_point&transport_agreement_id=000&country=NO&postcode=1337&address=Kadettangen 14
 ```
 
 The `carrier` parameter can be omitted when `transport_agreement_id` is given, as the carrier can be derived from it.
