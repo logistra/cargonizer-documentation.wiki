@@ -99,19 +99,19 @@ Map values are encoded using `[` and `]`
 
 In the query string
 
-`GET /babyOfTheYear?baby[name]=Bart+Harley+Jarvis&baby[stats][weight]=90&baby[stats][height]=10&baby[disqualified]=true`
+`GET /carOfTheYear?car[name]=Volvo+Amazon&car[stats][model]=1959&car[stats][color]=black&car[discontinued]=true`
 
 The parameters correspond to this JSON document:
 
 ```json
 {
-  "baby": {
-    "name": "Bart Harley Jarvis",
+  "car": {
+    "name": "Volvo Amazon",
     "stats": {
-      "weight": "90",
-      "height": "10"
+      "model": "1959",
+      "color": "black"
     },
-    "disqualified": "true"
+    "discontinued": "true"
   }
 }
 ```
@@ -120,14 +120,14 @@ The parameters correspond to this JSON document:
 
 Any parameter, including those in maps, can be specified to be part of a list by adding `[]` at the end of the name.
 
-`GET /babyOfTheYear?baby[notes][]=Massive+underbite&baby[notes][]=Flat+back+of+head`
+`GET /carOfTheYear?car[notes][]=three-point+seatbelt&car[notes][]=timeless+beauty`
 
 ```json
 {
-  "baby": {
+  "car": {
     "notes": [
-      "Massive underbite",
-      "Flat back of head"
+      "three-point seatbelt",
+      "timeless beauty"
     ]
   }
 }
