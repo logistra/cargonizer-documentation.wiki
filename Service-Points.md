@@ -58,7 +58,7 @@ GET https://api.cargonizer.no/service_partners.xml?carrier=bring2&product=bring2
 ### Postnord - MyPack Box
 
 ```
-GET https://api.cargonizer.no/service_partners.xml?carrier=postnord&product=postnord_mypack_small&country=NO&postcode=1337&address=Kadettangen 14
+GET https://api.cargonizer.no/service_partners.xml?carrier=tollpost_globe&product=postnord_mypack_small&country=NO&postcode=1337&address=Kadettangen 14
 ```
 
 ### Helthjem - Hentepakke
