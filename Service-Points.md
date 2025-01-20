@@ -140,7 +140,7 @@ https://api.cargonizer.no/service_partners.json \
   "carrier": "bring",
   "country": "NO",
   "postcode": "1337",
-  "address": "address=Kadettangen 14",
+  "address": "Kadettangen 14",
   "custom": {
     "params": {
       "pickupPointType": "manned"
