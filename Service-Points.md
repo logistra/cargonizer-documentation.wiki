@@ -128,7 +128,7 @@ GET https://api.cargonizer.no/service_partners.xml?carrier=helthjem&product=helt
 
 ### JSON parameters
 
-You may send a POST request to the endpoint with a `Content-Type: applicaiton/json` header and the parameters encoded in a JSON body.
+You may send a POST request to the endpoint with a `Content-Type: application/json` header and the parameters encoded in a JSON body.
 
 ```bash
 curl \
