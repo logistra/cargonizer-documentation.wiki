@@ -38,7 +38,7 @@ In particular, some custom parameters are passed through to the carrier's API us
       * https://developer.postnord.com/apis/details?systemName=location-v5-servicepoints nearest/byaddress
   * bring/bring2
     * params
-      * https://developer.bring.com/api/pickup-point/#get-pickup-points-by-address-get
+      * https://developer.bring.com/api/pickup-point/#get-pickup-points-by-address-get (Query Parameters)
   * helthjem
     * params
       * https://jira-di.atlassian.net/wiki/spaces/DIPUB/pages/1413251073/Parcel+Nearby+Servicepoint+API
