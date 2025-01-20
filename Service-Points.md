@@ -35,13 +35,13 @@ In particular, some custom parameters are passed through to the carrier's API us
 * custom
   * postnord/tollpost_globe
     * params
-      * https://developer.postnord.com/apis/details?systemName=location-v5-servicepoints nearest/byaddress
+      * https://developer.postnord.com/apis/details?systemName=location-v5-servicepoints (see "Nearest Service Points > nearest/byaddress > Parameters")
   * bring/bring2
     * params
-      * https://developer.bring.com/api/pickup-point/#get-pickup-points-by-address-get (Query Parameters)
+      * https://developer.bring.com/api/pickup-point/#get-pickup-points-by-address-get (see "Query parameters")
   * helthjem
     * params
-      * https://jira-di.atlassian.net/wiki/spaces/DIPUB/pages/1413251073/Parcel+Nearby+Servicepoint+API
+      * https://jira-di.atlassian.net/wiki/spaces/DIPUB/pages/1413251073/Parcel+Nearby+Servicepoint+API (see "Request body")
       * https://developer.helthjem.no/parcel-apis/nearby-service-points-api
 
 
