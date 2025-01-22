@@ -132,6 +132,9 @@ response = http.execute();
                 <address1>
                     <!-- Optional. Street address. -->
                 </address1>
+                <address2>
+                    <!-- Optional. Additional address information. -->
+                </address2>              
                 <postcode>
                     <!-- Required -->
                 </postcode>
