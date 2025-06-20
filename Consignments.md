@@ -100,8 +100,7 @@ response = http.execute();
 
             <consignee>             Required. The party that will receive the packages.
 
-            <service_partner>       Optional. Required if using Postnord MyPack Collect, 
-                                    Return Dropoff or Mypack Home Small product. 
+            <service_partner>       Optional. Required if using Postnord ServicePoint/Parcel Locker product. 
                                     The pick-up point that this consignment will be delivered to. 
                                     Consignee will pick up the parcels at this address. 
                                     Use the service_partners.xml to get a correct servicepartner.
