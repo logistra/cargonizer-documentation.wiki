@@ -198,8 +198,7 @@ All possible values shown here. Please contact DHL Express for further details
    <ultimate_consignee></ultimate_consignee>
    <exemption_citation></exemption_citation>
    <type_of_invoice>ENUM</type_of_invoice> <!-- choose between proforma or commercial -->
-   <eea_declaration>true</eea_declaration>
-   <authorization_number>65655522</authorization_number>
+   <customs_clearance_instructions>string</customs_clearance_instructions>
    <place_of_incoterms>string</place_of_incoterms>
    <signature>string</signature>
    <signature_name>string</signature_name>
