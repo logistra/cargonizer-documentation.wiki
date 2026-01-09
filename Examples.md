@@ -225,6 +225,8 @@ All possible values shown here. Please contact DHL Express for further details
                 "original_export_date": "string: eks: 2022-01-01",
                 "original_outbound_carrier": "string",
                 "original_export_tracking_id": "string",
+                "dds": "12345",
+                "taric": "64324",
               },
               {
                 "description": "Flux Capacitor",
@@ -242,6 +244,9 @@ All possible values shown here. Please contact DHL Express for further details
                 "original_export_date": "string: eks: 2022-01-01",
                 "original_outbound_carrier": "string",
                 "original_export_tracking_id": "string",
+                "dds": "757534",
+                "taric": "2323",
+
               },
               {
                 "description": "Units",
@@ -259,6 +264,8 @@ All possible values shown here. Please contact DHL Express for further details
                 "original_export_date": "string: eks: 2022-01-01",
                 "original_outbound_carrier": "string",
                 "original_export_tracking_id": "string",
+                "dds": "5555",
+                "taric": "33333",
               }
             ]
           }
