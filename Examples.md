@@ -214,7 +214,7 @@ All possible values shown here. Please contact DHL Express for further details
    <invoice_date_time>DateTime: Eks: 2023-02-21T12:05</invoice_date_time> <!-- REQUIRED -->
    <export_or_import>ENUM</export_or_import> <!-- REQUIRED -->
    <commercial_or_personal>ENUM</commercial_or_personal> <!-- REQUIRED -->
-   <origin_eeclaration_text_with_or_without_exporter_id>string</origin_eeclaration_text_with_or_without_exporter_id>
+   <origin_declaration_text_with_or_without_exporter_id>string</origin_declaration_text_with_or_without_exporter_id>
    <data> <!-- REQUIRED -->
         {
             "items": [
