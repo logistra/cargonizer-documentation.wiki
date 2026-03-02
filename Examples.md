@@ -140,12 +140,17 @@ All possible values shown here. Please contact DHL Express for further details
 ```xml
 <service id="dhl_express_electronic_invoice_edi">
    <consignor_eori_no></consignor_eori_no>
+   <consignor_eori_country></consignor_eori_country>
    <consignor_tax_id_vat_no></consignor_tax_id_vat_no>
+   <consignor_tax_id_vat_country></consignor_tax_id_vat_country>
    <consignor_ioss_osr_lvg_voec_no>string</consignor_ioss_osr_lvg_voec_no>
    <consignor_ioss_osr_lvg_voec_country>string</consignor_ioss_osr_lvg_voec_country>
    <consignee_tax_id_vat_no></consignee_tax_id_vat_no>
+   <consignee_tax_id_vat_country></consignee_tax_id_vat_country>
    <consignee_ioss_osr_lvg_voec_no>string</consignee_ioss_osr_lvg_voec_no>
+   <consignee_ioss_osr_lvg_voec_country>string</consignee_ioss_osr_lvg_voec_country>
    <consignee_eori_no>string</consignee_eori_no>
+   <consignee_eori_country>string</consignee_eori_country>
    <billed_to_name>Mr Joe</billed_to_name>
    <billed_to_address1>Street 3</billed_to_address1>
    <billed_to_address2></billed_to_address2>
@@ -154,9 +159,11 @@ All possible values shown here. Please contact DHL Express for further details
    <billed_to_city>Roma</billed_to_city>
    <billed_to_phone></billed_to_phone>
    <billed_to_tax_id_vat_no></billed_to_tax_id_vat_no>
+   <billed_to_tax_id_vat_country></billed_to_tax_id_vat_country>
    <billed_to_contact_name>string</billed_to_contact_name>
    <billed_to_email>string</billed_to_email>
    <billed_to_eori_no>string</billed_to_eori_no>
+   <billed_to_eori_country>string</billed_to_eori_country>
    <billed_to_ioss_osr_lvg_voec_no>string</billed_to_ioss_osr_lvg_voec_no>
    <billed_to_ioss_osr_lvg_voec_country>string</billed_to_ioss_osr_lvg_voec_country>
    <bank_inn></bank_inn>
@@ -179,7 +186,9 @@ All possible values shown here. Please contact DHL Express for further details
    <exporter_contact_name>string</exporter_contact_name>
    <exporter_email>string</exporter_email>
    <exporter_tax_id_vat_no>string</exporter_tax_id_vat_no>
+   <exporter_tax_id_vat_country>string</exporter_tax_id_vat_country>
    <exporter_eori_no>string</exporter_eori_no>
+   <exporter_eori_country>string</exporter_eori_country>
    <exporter_ioss_osr_lvg_voec_no>string</exporter_ioss_osr_lvg_voec_no>
    <exporter_ioss_osr_lvg_voec_country>string</exporter_ioss_osr_lvg_voec_country>
    <other_remarks></other_remarks>
