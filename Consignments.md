@@ -42,7 +42,7 @@ response = http.execute();
 
 ## XML
 ```xml
-<!--Alway begin with a <consignments> element. It is required.-->
+<!--Always begin with a <consignments> element. It is required.-->
 <consignments>
     <consignment transport_agreement="1433" print="false" estimate="false">
         <!--
@@ -232,6 +232,32 @@ response = http.execute();
                 -->   
             </item>   
         </items>
+        <!-- NVIT
+             https://mailchi.mp/d0de974335ed/bytt-til-fraktlsning-fra-logistra-og-spar-kostnader-14196304
+             https://mailchi.mp/aaf89673bc50/bytt-til-fraktlsning-fra-logistra-og-spar-kostnader-14196206
+
+             A <consignment> may contain several <nvit> elements, each element describing
+             a particular type of item.
+
+             quantity:       Required; integer. Quantity of customs articles.
+             number:         Required;  string. HS customs number. 6-10 digits.
+             description:    Required;  string. Description of item(s).
+             gross-weight:   Required;   float.
+             net-weight:     Optional;   float.
+             origin-country: Optional;  string. ISO 3166-1 alpha-2 country code.
+             currency:       Optional;  string. ISO 4217 3-letter currency code.
+             amount:         Optional;   float. Amount of `currency`.
+        -->
+        <nvit
+          quantity="5"
+          number="123456"
+          description="5 hand-rolled Macanudo cigars"
+          gross-weight="0.5"
+          net-weight="0.5"
+          origin-country="CU"
+          currency="CUP"
+          amount="1200.00"
+        />
         <services>
             <!-- Optional. Additional transport services must be specified here. Not all transport products supports services. -->
             <service id="postnord_notification_email" />
