@@ -206,7 +206,7 @@ All possible values shown here. Please contact DHL Express for further details
    <requiere_pedimento></requiere_pedimento>
    <ultimate_consignee></ultimate_consignee>
    <exemption_citation></exemption_citation>
-   <type_of_invoice>ENUM</type_of_invoice> <!-- choose between proforma or commercial -->
+   <type_of_invoice>ENUM</type_of_invoice> <!-- only commercial allowed -->
    <customs_clearance_instructions>string</customs_clearance_instructions>
    <place_of_incoterms>string</place_of_incoterms>
    <signature>string</signature>
