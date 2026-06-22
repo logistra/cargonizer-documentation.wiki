@@ -168,8 +168,12 @@ response = http.execute();
                           Example value: c===0010
                     -->
                 </customer-number>
-                <name>Extra Brandbu</name>
-                <address1>Torgvegen 3</address1>
+                <name>
+                    <!-- Required. Name of the Partner. -->
+                </name>
+                <address1>
+                    <!-- Required. Partners Street Address. -->
+                </address1>
                 <postcode>2760</postcode>
                 <city>BRANDBU</city>
                 <country>NO</country>
