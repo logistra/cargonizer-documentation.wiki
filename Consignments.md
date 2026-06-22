@@ -174,9 +174,15 @@ response = http.execute();
                 <address1>
                     <!-- Required. Partners Street Address. -->
                 </address1>
-                <postcode>2760</postcode>
-                <city>BRANDBU</city>
-                <country>NO</country>
+                <postcode>
+                    <!-- Required. Partners Postal Code. -->
+                </postcode>
+                <city>
+                    <!-- Required. Partners Name of City/Place name. -->
+                </city>
+                <country>
+                    <!-- Required. Only ISO 3166-1 (2-alpha) is supported. -->          
+                </country>
             </service_partner>
             <freight_payer_address>
                 <customer-number>
