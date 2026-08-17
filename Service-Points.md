@@ -55,7 +55,7 @@ The API does not require authentication, but it is strongly recommended to both 
 GET https://api.cargonizer.no/service_partners.xml?carrier=bring2&product=bring2_parcel_pickup_point&country=NO&postcode=1337&address=Kadettangen 14
 ```
 
-### Postnord - MyPack Box
+### Postnord - Parcel Locker
 
 ```
 GET https://api.cargonizer.no/service_partners.xml?carrier=tollpost_globe&product=postnord_mypack_small&country=NO&postcode=1337&address=Kadettangen 14
