@@ -137,10 +137,12 @@ curl \
 https://api.cargonizer.no/service_partners.json \
 -d @- <<'EOF'
 {
-  "carrier": "bring",
+  "carrier": "bring2",
   "country": "NO",
   "postcode": "1337",
   "address": "Kadettangen 14",
+  "product": "bring2_parcel_pickup_point",
+  "transport_agreement_id": "15222",
   "custom": {
     "params": {
       "pickupPointType": "manned"
