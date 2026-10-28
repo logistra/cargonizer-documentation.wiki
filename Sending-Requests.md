@@ -25,6 +25,18 @@ The HTTP method determines the action you are performing on the endpoint/resourc
 |PATCH| Update a resource|
 |DELETE|Delete a resource|
 
+## Identifying Your Integration
+
+Please include a descriptive `User-Agent` header in all requests. It should contain the name of your product or company, its version, and a contact address.
+
+```
+User-Agent: AcmeWMS/4.2 (support@acme.com)
+```
+
+This helps us identify your integration, give you faster support if something goes wrong, and contact the right people about changes that may affect you.
+
+If you don't set this header, your HTTP library usually sends a generic default (for example `python-requests/2.32.3` or `Java/17`), which doesn't tell us who you are.
+
 
 ## Formats
 
