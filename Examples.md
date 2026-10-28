@@ -236,6 +236,9 @@ All possible values shown here. Please contact DHL Express for further details
                 "original_export_tracking_id": "string",
                 "dds": "12345",
                 "taric": "64324",
+                "merchant_product_id": "MPID123",
+                "non_standardized_manufacturer_product_id": "NSMPID123",
+                "standardized_manufacturer_product_id": "SMPID123"
               },
               {
                 "description": "Flux Capacitor",
@@ -255,7 +258,9 @@ All possible values shown here. Please contact DHL Express for further details
                 "original_export_tracking_id": "string",
                 "dds": "757534",
                 "taric": "2323",
-
+                "merchant_product_id": "MPID123",
+                "non_standardized_manufacturer_product_id": "NSMPID123",
+                "standardized_manufacturer_product_id": "SMPID123"
               },
               {
                 "description": "Units",
@@ -275,6 +280,9 @@ All possible values shown here. Please contact DHL Express for further details
                 "original_export_tracking_id": "string",
                 "dds": "5555",
                 "taric": "33333",
+                "merchant_product_id": "MPID123",
+                "non_standardized_manufacturer_product_id": "NSMPID123",
+                "standardized_manufacturer_product_id": "SMPID123"
               }
             ]
           }
