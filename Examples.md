@@ -132,8 +132,8 @@ In addition you must add insurance amount and item description for each item/par
 ```
 </details>
 
-<details id="dhl_express_ei">
-<summary><em>DHL Express - Electronic Invoice</em></summary>
+<details>
+<summary><em id="dhl_express_ei">DHL Express - Electronic Invoice</em></summary>
 
 All possible values shown here. Please contact DHL Express for further details
 
